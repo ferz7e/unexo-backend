@@ -1,0 +1,4037 @@
+{
+  "faculties": [
+    {
+      "name": "Facultad de Ingeniería",
+      "degrees": [
+        {
+          "name": "Bioingeniería",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción a la Bioingenieria" },
+                { "name": "Álgebra y Geometria" },
+                { "name": "Analitica" },
+                { "name": "Cálculo I" },
+                { "name": "Informática I" },
+                { "name": "Química I" },
+                { "name": "Fisica I" },
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Química II" },
+                { "name": "Física II" },
+                { "name": "Cálculo II" },
+                { "name": "Inglés II" },
+                { "name": "Biología" },
+                { "name": "Matemática Aplicada" },
+                { "name": "Informática II" },
+                { "name": "Electrotecnia" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Anatomía" },
+                { "name": "Electrónica Analógica I" },
+                { "name": "Física III" },
+                { "name": "Biomecánica" },
+                { "name": "Fisiología" },
+                { "name": "Electrónica Analógica II" },
+                { "name": "Sistemas Digitales I" },
+                { "name": "Control" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Economía y Empresa" },
+                { "name": "Fisiopatología" },
+                { "name": "Sistemas Digitales II" },
+                { "name": "Sensores y Transductores" },
+                { "name": "Biomateriales" },
+                { "name": "Ingeniería de Rehabilitación" },
+                { "name": "Matemática Estadística" },
+                { "name": "Procesamiento de Señales Biomédicas" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Señales Biomédicas" },
+                { "name": "Instrumentación Biomédica I" },
+                { "name": "Imágenes en Medicina" },
+                { "name": "Medicina Nuclear" },
+                { "name": "Instrumentación Biomédica II" },
+                { "name": "Gestión y Organización de la Producción" },
+                { "name": "Instalaciones Hospitalarias" },
+                { "name": "Prácticas Socioeducativas" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "6to",
+              "subjects": [
+                { "name": "Práctica Profesional Supervisada" },
+                { "name": "Trabajo Integrador Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería Agronómica",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Botánica Morfológica" },
+                { "name": "Química General e Inorgánica" },
+                { "name": "Matemática" },
+                { "name": "Seminario" },
+                { "name": "Botánica Sistemática" },
+                { "name": "Agricultura" },
+                { "name": "Estadística y Diseño Experimental" },
+                { "name": "Química Orgánica" },
+                { "name": "Física" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Zoología Agrícola" },
+                { "name": "Topografía" },
+                { "name": "Bioquímica Agrícola" },
+                { "name": "Química Analítica" },
+                { "name": "Fitopatología" },
+                { "name": "Microbiología Agrícola" },
+                { "name": "Climatología Agrícola" },
+                { "name": "Economía Agrícola" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Fisiología Vegetal" },
+                { "name": "Edafología" },
+                { "name": "Genética y Mejoramiento" },
+                { "name": "Extensión y Sociología Rural" },
+                { "name": "Anatomía y Fisiología Animal" },
+                { "name": "Manejo del Recurso Hídrico" },
+                { "name": "Maquinaria Agrícola" },
+                { "name": "Ecología" },
+                { "name": "Taller Integrador I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Protección Vegetal" },
+                { "name": "Manejo del Recurso Hídrico II" },
+                { "name": "Nutrición Animal" },
+                { "name": "Producción Animal" },
+                { "name": "Manejo y Conservación del Suelo" },
+                { "name": "Administración y Comercialización Agropecuaria" },
+                { "name": "Manejo del Pastizal y Pasturas" },
+                { "name": "Sistemas de Información Geográfica" },
+                { "name": "Taller Integrador II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Fruticultura" },
+                { "name": "Horticultura I" },
+                { "name": "Silvicultura" },
+                { "name": "Agricultura Especial" },
+                { "name": "Viticultura" },
+                { "name": "Olivicultura" },
+                { "name": "Planificación y Desarrollo Rural Sostenible" },
+                { "name": "Enología" },
+                { "name": "Horticultura II" },
+                { "name": "Riego Presurizado" },
+                { "name": "Manejo de Suelos Salinos y Sódicos" },
+                { "name": "Formulación y Evaluación de Proyectos de Inversión" },
+                { "name": "Gestión Ambiental" },
+                { "name": "Taller Integrador III" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería Civil",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Cálculo I" },
+                { "name": "Introducción a la Ingeniería Civil" },
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Gestión Ambiental" },
+                { "name": "Química" },
+                { "name": "Computación" },
+                { "name": "Física I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Estabilidad I" },
+                { "name": "Estudio y Ensayo de Materiales" },
+                { "name": "Cálculo II" },
+                { "name": "Estadística" },
+                { "name": "Física II" },
+                { "name": "Topografía Aplicada" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Geología Aplicada" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Mecánica de Suelos" },
+                { "name": "Construcción de Edificios" },
+                { "name": "Estabilidad II" },
+                { "name": "Hidráulica General" },
+                { "name": "Arquitectura y Urbanismo" },
+                { "name": "Hidrología, Riego y Drenaje" },
+                { "name": "Análisis Estructural" },
+                { "name": "Organización" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Hormigón I y Mampostería Estructural" },
+                { "name": "Obras Hidráulicas y Portuarias" },
+                { "name": "Estructuras Metálicas y de Madera" },
+                { "name": "Vías de Comunicación I" },
+                { "name": "Ingeniería Legal y Tasaciones" },
+                { "name": "Economía y Gerenciamiento de Obras Civiles" },
+                { "name": "Vías de Comunicación II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Ingeniería Sanitaria y Ambiental" },
+                { "name": "Instalaciones" },
+                { "name": "Hormigón II" },
+                { "name": "Calidad, Higiene y Seguridad en la Construcción" },
+                { "name": "Geotecnia y Fundaciones" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería de Minas",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Álgebra Lineal" },
+                { "name": "Cálculo I" },
+                { "name": "Química" },
+                { "name": "Computación" },
+                { "name": "Introducción a la Minería" },
+                { "name": "Geometría Analítica" },
+                { "name": "Física I" },
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Seminario" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Física II" },
+                { "name": "Cálculo II" },
+                { "name": "Mineralogía I" },
+                { "name": "Estadística" },
+                { "name": "Interpretación y Traducción de Textos en Inglés" },
+                { "name": "Seminario II" },
+                { "name": "Mineralogía II" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Estática y Resistencia de Materiales" },
+                { "name": "Inglés Conversacional" },
+                { "name": "Fisicoquímica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Geología y Petrología" },
+                { "name": "Topografía de Minas" },
+                { "name": "Mecánica Aplicada a la Minería" },
+                { "name": "Legislación Minera y del Trabajo" },
+                { "name": "Yacimientos de Minerales" },
+                { "name": "Tecnología de Sondeos" },
+                { "name": "Mecánica de Rocas" },
+                { "name": "Máquinas Mineras" },
+                { "name": "Química Analítica" },
+                { "name": "Práctica Profesional Supervisada I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Exploración" },
+                { "name": "Tratamiento Mecánico de Minerales I" },
+                { "name": "Análisis de Menas" },
+                { "name": "Explotación de Minas I" },
+                { "name": "Voladura de Rocas" },
+                { "name": "Tratamiento Mecánico de Minerales II" },
+                { "name": "Software de Aplicación Minera" },
+                { "name": "Explotación de Minas II" },
+                { "name": "Construcciones Mineras" },
+                { "name": "Economía Minera" },
+                { "name": "Práctica Profesional Supervisada II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Planificación Minera" },
+                { "name": "Gestión Empresaria" },
+                { "name": "Evaluación de Proyectos Mineros" },
+                { "name": "Relaciones Humanas y Dinámica de Grupo" },
+                { "name": "Metalurgia" },
+                { "name": "Estudio y Control del Impacto Ambiental" },
+                { "name": "Hidrometalurgia" },
+                { "name": "Higiene y Seguridad en el Trabajo" },
+                { "name": "Trabajo Integrador Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería en Energía Eléctrica",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Cálculo I" },
+                { "name": "Química" },
+                { "name": "Inglés I" },
+                { "name": "Comunicación Oral y Escrita" },
+                { "name": "Física I" },
+                { "name": "Informática" },
+                { "name": "Dibujo y Diseño Asistido por Computadora" },
+                { "name": "Introducción a la Ingeniería en Energía Eléctrica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Cálculo II" },
+                { "name": "Física II" },
+                { "name": "Mecánica y Resistencia de Materiales" },
+                { "name": "Inglés II" },
+                { "name": "Derecho y Legislación" },
+                { "name": "Matemática Aplicada" },
+                { "name": "Análisis de Circuitos Eléctricos" },
+                { "name": "Métodos de Optimización / Métodos Numéricos" },
+                { "name": "Estadística" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Teoría de Campos Electromagnéticos" },
+                { "name": "Medidas y Materiales Eléctricos" },
+                { "name": "Principios de Electrónica y Telecomunicaciones" },
+                { "name": "Mecánica de Fluidos y Máquinas Hidráulicas" },
+                { "name": "Termodinámica y Máquinas Térmicas" },
+                { "name": "Higiene, Seguridad y Gestión Ambiental" },
+                { "name": "Máquinas Eléctricas - Estado Estacionario" },
+                { "name": "Teoría de Control" },
+                { "name": "Proyecto Integrador" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Electrónica de Potencia" },
+                { "name": "Máquinas Eléctricas - Comportamiento Transitorio" },
+                { "name": "Instalaciones Eléctricas" },
+                { "name": "Economía y Empresa" },
+                { "name": "Generación de Energía Eléctrica" },
+                { "name": "Transmisión y Distribución de Energía Eléctrica" },
+                { "name": "Análisis de Sistemas Eléctricos de Potencia" },
+                { "name": "Economía de la Energía y Mercados Eléctrico" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Proyecto Integrador II" },
+                { "name": "Protección y Control" },
+                { "name": "Planificación y Evaluación de Proyectos" },
+                { "name": "Técnicas de Alta Tensión" },
+                { "name": "Práctica Profesional Supervisada" },
+                { "name": "Proyecto Integrador Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería Electromecánica",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Cálculo I" },
+                { "name": "Química" },
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Formación Profesional" },
+                { "name": "Sistemas de Representación Gráfica" },
+                { "name": "Física I" },
+                { "name": "Computación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Física II" },
+                { "name": "Cálculo II" },
+                { "name": "Estadística" },
+                { "name": "Mecánica de Materiales" },
+                { "name": "Inglés II" },
+                { "name": "Matemática Aplicada" },
+                { "name": "Termodinámica" },
+                { "name": "Electrotecnia I" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Materiales Mecánicos" },
+                { "name": "Materiales Eléctricos" },
+                { "name": "Mecánica Racional y Mecanismos" },
+                { "name": "Electrotecnia II" },
+                { "name": "Gestión de Empresas" },
+                { "name": "Elementos de Máquinas" },
+                { "name": "Mecánica de los Fluidos" },
+                { "name": "Mediciones Eléctricas y Metrología de Control" },
+                { "name": "Máquinas Eléctricas" },
+                { "name": "Electrónica y Control Industrial" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Proyecto Integrador" },
+                { "name": "Transferencia del Calor" },
+                { "name": "Sistemas de Automatización Industrial" },
+                { "name": "Tecnología Mecánica" },
+                { "name": "Organización Industrial" },
+                { "name": "Máquinas Hidráulicas" },
+                { "name": "Máquinas Térmicas" },
+                { "name": "Introducción a la Formulación y Evaluación de Proyectos de Inversión" },
+                { "name": "Gestión Ambiental" },
+                { "name": "Sistemas de Suministro de Energía" },
+                { "name": "Instalaciones Industriales" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Análisis del Funcionamiento de Sistemas de Potencia" },
+                { "name": "Energías Renovables y Sistemas de Almacenamiento" },
+                { "name": "Instalaciones Eléctricas" },
+                { "name": "Gestión de Mantenimiento Industrial" },
+                { "name": "Higiene y Seguridad del Trabajo" },
+                { "name": "Análisis de Datos para Ingenieros/as" },
+                { "name": "Trabajo Integrador Final" },
+                { "name": "Práctica Profesional Supervisada" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería Electrónica",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Cálculo I" },
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Introducción a los Sistemas Digitales" },
+                { "name": "Introducción a la Ingeniería" },
+                { "name": "Física I" },
+                { "name": "Química" },
+                { "name": "Programación A" },
+                { "name": "Inglés Técnico" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Cálculo I" },
+                { "name": "Física II" },
+                { "name": "Programación B" },
+                { "name": "Sistemas de Representación" },
+                { "name": "Señales y Sistemas" },
+                { "name": "Electrotecnia A" },
+                { "name": "Probabilidad y Estadística" },
+                { "name": "Economía y Legislación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Control A" },
+                { "name": "Electrónica A" },
+                { "name": "Propagación y Radiación" },
+                { "name": "Sistemas Digitales A" },
+                { "name": "Procesamiento de Señales" },
+                { "name": "Control B" },
+                { "name": "Electrónica B" },
+                { "name": "Proyecto Integrador I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Electrotecnia B" },
+                { "name": "Telecomunicaciones A" },
+                { "name": "Sistemas Digitales B" },
+                { "name": "Gestión y Organización" },
+                { "name": "Electrónica C" },
+                { "name": "Telecomunicaciones B" },
+                { "name": "Sistemas Digitales C" },
+                { "name": "Proyecto Integrador II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Identificación, Simulación y Optimización" },
+                { "name": "Control Industrial" },
+                { "name": "Electrónica D" },
+                { "name": "Ejercicio Profesional de la Ingeniería" },
+                { "name": "Proyecto Integrador II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería en Agrimensura",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Análisis Matemático I" },
+                { "name": "Cálculo Numérico" },
+                { "name": "Computación" },
+                { "name": "Geometría Analítica" },
+                { "name": "Topografía I" },
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Análisis Matemático II" },
+                { "name": "Topografía II" },
+                { "name": "Economía" },
+                { "name": "Física" },
+                { "name": "Matemática Aplicada" },
+                { "name": "Elementos de Geología y Fisiografía" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Física II" },
+                { "name": "Topografía Aplicada" },
+                { "name": "Elementos de Edificios y Agrología" },
+                { "name": "Redes Topográficas" },
+                { "name": "Agrimensura Legal I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Elementos de Geofísica" },
+                { "name": "Actos de Levantamiento Parcelario" },
+                { "name": "Valuaciones" },
+                { "name": "Geodesia I" },
+                { "name": "Fraccionamientos y Urbanizaciones" },
+                { "name": "Teledetección y Fotointerpretación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Geodesia II" },
+                { "name": "Cartografía Matemática" },
+                { "name": "Catastro" },
+                { "name": "Sistemas de Información Territorial" },
+                { "name": "Agrimensura Legal II" },
+                { "name": "Fotogrametría" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería en Alimentos",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Cálculo I" },
+                { "name": "Química" },
+                { "name": "Introducción a la Ingeniería en Alimentos" },
+                { "name": "Química General e Inorgánica" },
+                { "name": "Física I" },
+                { "name": "Computación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Cálculo I" },
+                { "name": "Física II" },
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Inglés" },
+                { "name": "Química Orgánica" },
+                { "name": "Derecho y Legislación" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Estadística" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Química Biológica" },
+                { "name": "Termodinámica Química" },
+                { "name": "Higiene y Seguridad en el Trabajo" },
+                { "name": "Gestión y Aseguramiento de la Calidad de los Alimentos" },
+                { "name": "Fisicoquímica" },
+                { "name": "Fenómenos de Transporte" },
+                { "name": "Materiales e Instalaciones Industriales" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Microbiología General" },
+                { "name": "Tecnología de la Energía" },
+                { "name": "Operaciones Unitarias I" },
+                { "name": "Organización Industrial" },
+                { "name": "Microbiología de los Alimentos" },
+                { "name": "Operaciones Unitarias II" },
+                { "name": "Química Analítica" },
+                { "name": "Ingeniería Económica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Operaciones Unitarias III" },
+                { "name": "Ingeniería de Bioprocesos" },
+                { "name": "Tecnología Ambiental" },
+                { "name": "Procesamiento de Alimentos I" },
+                { "name": "Formulación y Evaluación de Proyectos" },
+                { "name": "Bromatología" },
+                { "name": "Ingeniería de Sistemas de Procesos en la Industria Alimentaria" },
+                { "name": "Procesamiento de Alimentos II" },
+                { "name": "Control de Procesos" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería en Metalurgia Extractiva",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Cálculo I" },
+                { "name": "Química" },
+                { "name": "Computación" },
+                { "name": "Seminario I" },
+                { "name": "Química General e Inorgánica" },
+                { "name": "Física I" },
+                { "name": "Introducción a la Metalurgia Extractiva" },
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Física II" },
+                { "name": "Cálculo II" },
+                { "name": "Mineralogía I" },
+                { "name": "Estadística" },
+                { "name": "Mineralogía II" },
+                { "name": "Fisicoquímica General" },
+                { "name": "Mecánica Aplicada y Electrotecnia" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Seminario II" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Fenómenos de Transporte en Metalurgia" },
+                { "name": "Termodinámica Aplicada" },
+                { "name": "Química Analítica Metalúrgica" },
+                { "name": "Seminario III" },
+                { "name": "Ciencia e Ingeniería de los Materiales" },
+                { "name": "Fisicoquímica Metalúrgica" },
+                { "name": "Análisis de Minas y Productos de Planta" },
+                { "name": "Diseño Experimental" },
+                { "name": "Práctica Profesional I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Beneficio de Minerales" },
+                { "name": "Transporte y Almacenamiento de Sólidos" },
+                { "name": "Economía y Organización Industrial" },
+                { "name": "Mineralogía Aplicada" },
+                { "name": "Hidrometalurgia" },
+                { "name": "Flotación" },
+                { "name": "Pirometalurgia" },
+                { "name": "Práctica Profesional II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Control e Instrumentación de Procesos" },
+                { "name": "Gestión Ambiental y Tratamiento de Efluentes" },
+                { "name": "Proyecto de Planta" },
+                { "name": "Higiene y Seguridad en el Trabajo" },
+                { "name": "Trabajo Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería Industrial",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Cálculo I" },
+                { "name": "Introducción a la Ingeniería Industrial" },
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Sistemas de Representación Gráfica" },
+                { "name": "Informática y Sistemas de Información" },
+                { "name": "Física I" },
+                { "name": "Atributos para el Desarrollo del Perfil Profesional" },
+                { "name": "Química" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Cálculo II" },
+                { "name": "Economía para Ingenieros Industriales" },
+                { "name": "Física II" },
+                { "name": "Estadística" },
+                { "name": "Legislación Industrial" },
+                { "name": "Termodinámica" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Bases y Herramientas para la Gestión" },
+                { "name": "Electrotecnia y Máquinas Eléctricas" },
+                { "name": "Inglés I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Técnica de la Energía" },
+                { "name": "RRHH en los Procesos Organizacionales" },
+                { "name": "Mecánica del Cuerpo Rígido" },
+                { "name": "Finanzas Corporativas" },
+                { "name": "Inglés II" },
+                { "name": "Higiene y Seguridad" },
+                { "name": "Ciencia de los Materiales" },
+                { "name": "Investigación Operativa" },
+                { "name": "Mecánica de Fluidos y Máquinas Hidráulicas" },
+                { "name": "Gestión de Operaciones" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Estandarización y Mejora Continua" },
+                { "name": "Planeamiento y Programación de la Producción" },
+                { "name": "Tecnología del Control" },
+                { "name": "Desarrollo Emprendedor" },
+                { "name": "Análisis de Datos para Ingenieros Industriales" },
+                { "name": "Modelado y Simulación" },
+                { "name": "Logística" },
+                { "name": "Comercialización" },
+                { "name": "Sustentabilidad Medioambiental" },
+                { "name": "Instalaciones Eléctricas y Eficiencia" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Instalaciones Eléctricas y Eficiencia" },
+                { "name": "Gestión y Optimización de la Cadena de Suministros" },
+                { "name": "Diagnóstico y Profesionalización de Organizaciones" },
+                { "name": "Proyectos" },
+                { "name": "Estrategia de Negocios" },
+                { "name": "Práctica Profesional Supervisada" },
+                { "name": "Trabajo Integrador Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería Mecánica",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Álgebra" },
+                { "name": "Cálculo I" },
+                { "name": "Computación" },
+                { "name": "Química" },
+                { "name": "Inglés I" },
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Física I" },
+                { "name": "Geometría Analítica" },
+                { "name": "Inglés II" },
+                { "name": "Formación Humanística y Profesional" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Física II" },
+                { "name": "Cálculo II" },
+                { "name": "Estadística" },
+                { "name": "Gestión Ambiental" },
+                { "name": "Matemática Aplicada" },
+                { "name": "Ciencias de los Materiales" },
+                { "name": "Termodinámica" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Economía" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Mecánica Teórica" },
+                { "name": "Mecánica de Materiales" },
+                { "name": "Electrotecnia y Máquinas Eléctricas" },
+                { "name": "Gestión y Control de Calidad" },
+                { "name": "Legislación Industrial" },
+                { "name": "Mecánica de los Fluidos" },
+                { "name": "Transferencia de Calor y Materia" },
+                { "name": "Tecnología de los Materiales" },
+                { "name": "Mecanismos" },
+                { "name": "Seguridad del Trabajo y Ambiental" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Electrónica y Control" },
+                { "name": "Máquinas Térmicas I" },
+                { "name": "Métodos Numéricos en la Mecánica" },
+                { "name": "Organización Industrial" },
+                { "name": "Tecnología Mecánica" },
+                { "name": "Elementos de Máquinas" },
+                { "name": "Instalaciones Industriales" },
+                { "name": "Técnicas de Gestión" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Automatización Industrial" },
+                { "name": "Taller de Diseño" },
+                { "name": "Máquinas Térmicas II" },
+                { "name": "Máquinas Hidráulicas" },
+                { "name": "Práctica de Fábrica" },
+                { "name": "Trabajo Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ingeniería Química",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Cálculo I" },
+                { "name": "Química" },
+                { "name": "Introducción a la Ingeniería Química" },
+                { "name": "Química General e Inorgánica" },
+                { "name": "Física I" },
+                { "name": "Computación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Cálculo II" },
+                { "name": "Física II" },
+                { "name": "Dibujo y Sistemas de Representación" },
+                { "name": "Inglés" },
+                { "name": "Química Orgánica" },
+                { "name": "Termodinámica Química" },
+                { "name": "Métodos Numéricos" },
+                { "name": "Estadística" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Química Analítica General" },
+                { "name": "Tecnología de la Energía" },
+                { "name": "Sistemas de Gestión y Control Estadístico de Procesos" },
+                { "name": "Derecho y Legislación" },
+                { "name": "Fisicoquímica" },
+                { "name": "Fenómenos de Transporte" },
+                { "name": "Materiales e Instalaciones Industriales" },
+                { "name": "Organización Industrial" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Ingeniería de las Reacciones Químicas I" },
+                { "name": "Higiene y Seguridad en el Trabajo" },
+                { "name": "Operaciones Unitarias" },
+                { "name": "Microbiología" },
+                { "name": "Ingeniería de las Reacciones Bioquímicas" },
+                { "name": "Procesos de Separación I" },
+                { "name": "Ingeniería Económica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Procesos de Separación II" },
+                { "name": "Ingeniería de las Reacciones Electroquímicas" },
+                { "name": "Formulación y Evaluación de Proyectos" },
+                { "name": "Tecnología Ambiental" },
+                { "name": "Ingeniería de los Sistemas de Procesos" },
+                { "name": "Control de Procesos" },
+                { "name": "Trabajo Integrador Final (TIF)" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tecnicatura en Agroindustrias",
+          "academicYears": []
+        }
+      ]
+    },
+    {
+      "name": "Facultad de Ciencias Exactas, Físicas y Naturales",
+      "degrees": [
+        {
+          "name": "Tec. Universitaria en Programación Web",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Algoritmos y Resolución de Problemas" },
+                { "name": "Introducción al Desarrollo Web" },
+                { "name": "Estructura y Funcionamiento de Computadoras" },
+                { "name": "Diseño Web I" },
+                { "name": "Sistemas Operativos" },
+                { "name": "Programación Procedural" },
+                { "name": "Matemática Aplicada a la Informática" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Diseño Web II" },
+                { "name": "Base de Datos" },
+                { "name": "Programación Orientada a Objetos" },
+                { "name": "Desarrollo Back-end I" },
+                { "name": "Inglés I" },
+                { "name": "Estructuras de Datos y Algoritmos" },
+                { "name": "Redes" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Seguridad en Aplicaciones Web" },
+                { "name": "Desarrollo Back-end II" },
+                { "name": "Inglés II" },
+                { "name": "Desarrollo Back-end III" },
+                { "name": "Programación para Móviles" },
+                { "name": "Desarrollo Front-end" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Biología",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Introducción a la Biología" },
+                { "name": "Geografía Física" },
+                { "name": "Química General" },
+                { "name": "Biología Animal" },
+                { "name": "Análisis Matemático" },
+                { "name": "Elementos de Geología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Taller de Laboratorio" },
+                { "name": "Química Orgánica" },
+                { "name": "Diversidad de Invertebrados" },
+                { "name": "Anatomía y Morfología Vegetal" },
+                { "name": "Química Biológica" },
+                { "name": "Bioestadística" },
+                { "name": "Física I" },
+                { "name": "Biología de Microorganismos, Protistas y Hongos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Principios de Geomorfología y Suelos" },
+                { "name": "Biología Celular y Molecular" },
+                { "name": "Física II" },
+                { "name": "Ecología General" },
+                { "name": "Genética General" },
+                { "name": "Botánica Sistemática" },
+                { "name": "Diversidad de Vertebrados" },
+                { "name": "Ética" },
+                { "name": "Taller de Campo" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Epistemología y Metodología de la Investigación" },
+                { "name": "Ecología de Organismos y Poblaciones" },
+                { "name": "Fisiología Animal" },
+                { "name": "Procesamiento y Análisis de Datos Biológicos" },
+                { "name": "Antropología y Sociología de las Zonas Secas" },
+                { "name": "Diseño Experimental" },
+                { "name": "Fisiología Vegetal" },
+                { "name": "Ecología de Comunidades y Ecosistemas" },
+                { "name": "Evolución" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Evaluación de Recursos Naturales Renovables" },
+                { "name": "Biología de la Conservación" },
+                { "name": "Manejo Integrado de Cuencas Hídricas" },
+                { "name": "Ecología del Desierto" },
+                { "name": "Manejo Integrado de Bosques y Pasturas Naturales" },
+                { "name": "Manejo Ecológico de Fauna Silvestre" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Astronomía",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Análisis Matemático I" },
+                { "name": "Geometría Analítica" },
+                { "name": "Álgebra" },
+                { "name": "Análisis Matemático II" },
+                { "name": "Física I" },
+                { "name": "Computación I" },
+                { "name": "Astronomía Esférica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Análisis Matemático III" },
+                { "name": "Física II" },
+                { "name": "Astronomía General" },
+                { "name": "Computación II" },
+                { "name": "Química" },
+                { "name": "Física III" },
+                { "name": "Estadística Aplicada" },
+                { "name": "Análisis Numéricos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Termodinámica" },
+                { "name": "Métodos Matemáticos de la Física" },
+                { "name": "Mecánica Analítica" },
+                { "name": "Física IV" },
+                { "name": "Astronomía de Posición" },
+                { "name": "Electromagnetismo" },
+                { "name": "Mecánica Cuántica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Astrofísica General" },
+                { "name": "Mecánica Celeste" },
+                { "name": "Mecánica Estadística" },
+                { "name": "Astronomía Estelar" },
+                { "name": "Métodos Físicos de la Observación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Astronomía Galáctica y Extragaláctica" },
+                { "name": "Práctica Astronómica" },
+                { "name": "Trabajo Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Geofísica",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Análisis Matemático I" },
+                { "name": "Geometría Analítica" },
+                { "name": "Álgebra" },
+                { "name": "Geología General" },
+                { "name": "Análisis Matemático II" },
+                { "name": "Física I" },
+                { "name": "Computación I" },
+                { "name": "Geofísica General" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Análisis Matemático III" },
+                { "name": "Física II" },
+                { "name": "Química" },
+                { "name": "Computación II" },
+                { "name": "Geología Aplicada I" },
+                { "name": "Física III" },
+                { "name": "Análisis Estadísticos" },
+                { "name": "Métodos Numéricos y Análisis de Datos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Física de la Tierra" },
+                { "name": "Topografía, Geodesia y Cartografía" },
+                { "name": "Mecánica del Continuo" },
+                { "name": "Física IV" },
+                { "name": "Procesamiento de Señales" },
+                { "name": "Teoría de Ondas" },
+                { "name": "Geología Estructural" },
+                { "name": "Geología Aplicada II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Sismología General" },
+                { "name": "Métodos Eléctricos I" },
+                { "name": "Prospección Sísmica I" },
+                { "name": "Gravimetría y Magnetometría" },
+                { "name": "Prospección Sísmica II" },
+                { "name": "Métodos Eléctricos II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [{ "name": "Trabajo Final" }, { "name": "Otras" }]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Sistemas de Información",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Algoritmos y Resolución de Problemas" },
+                { "name": "Matemática Básica" },
+                { "name": "Estructura y Funcionamiento de Computadoras" },
+                { "name": "Programación Procedural" },
+                { "name": "Algebra Lineal" },
+                { "name": "Sistemas Operativos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Programación Orientada a Objetos" },
+                { "name": "Teoría de la Computación" },
+                { "name": "Análisis Matemático I" },
+                { "name": "Ingeniería de Sistemas I" },
+                { "name": "Estructura de Datos y Algoritmos" },
+                { "name": "Programación Web" },
+                { "name": "Análisis Matemático II" },
+                { "name": "Inglés I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Paradigmas de Lenguajes" },
+                { "name": "Base de Datos I" },
+                { "name": "Inglés II" },
+                { "name": "Ingeniería de Software I" },
+                { "name": "Redes" },
+                { "name": "Aspectos Profesionales y Sociales" },
+                { "name": "Legislación Profesional" },
+                { "name": "Probabilidad y Estadística" },
+                { "name": "Algoritmos Numéricos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Auditoría" },
+                { "name": "Ingeniería de Software II" },
+                { "name": "Computabilidad y Complejidad" },
+                { "name": "Modelos y Simulación" },
+                { "name": "Sistemas Distribuidos y Paralelismo" },
+                { "name": "Base de Datos II" },
+                { "name": "Ingeniería de Sistemas II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Inteligencia Artificial" },
+                { "name": "Ingeniería de Software III" },
+                { "name": "Ingeniería de Sistemas III" },
+                { "name": "Epistemología y Metodología de la Investigación Científica" },
+                { "name": "Inteligencia de Negocios" },
+                { "name": "Proyectos de Innovación Tecnológica" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Ciencias de la Computación",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Algoritmos y Resolución de Problemas" },
+                { "name": "Matemática Básica" },
+                { "name": "Estructura y Funcionamiento de Computadoras" },
+                { "name": "Programación Procedural" },
+                { "name": "Algebra Lineal" },
+                { "name": "Sistemas Operativos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Programación Orientada a Objetos" },
+                { "name": "Teoría de la Computación" },
+                { "name": "Análisis Matemático I" },
+                { "name": "Ingeniería de Sistemas I" },
+                { "name": "Estructura de Datos y Algoritmos" },
+                { "name": "Programación Web" },
+                { "name": "Análisis Matemático II" },
+                { "name": "Inglés I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Paradigmas de Lenguajes" },
+                { "name": "Base de Datos I" },
+                { "name": "Inglés II" },
+                { "name": "Ingeniería de Software I" },
+                { "name": "Redes" },
+                { "name": "Aspectos Profesionales y Sociales" },
+                { "name": "Legislación Profesional" },
+                { "name": "Probabilidad y Estadística" },
+                { "name": "Algoritmos Numéricos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Auditoría" },
+                { "name": "Ingeniería de Software II" },
+                { "name": "Computabilidad y Complejidad" },
+                { "name": "Teoría de la Información" },
+                { "name": "Sistemas Distribuidos y Paralelismo" },
+                { "name": "Base de Datos II" },
+                { "name": "Compiladores" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Inteligencia Artificial" },
+                { "name": "Ingeniería de Software III" },
+                { "name": "Computación Gráfica y Visualización" },
+                { "name": "Epistemología y Metodología de la Investigación Científica" },
+                { "name": "Lógica y Optimización Aplicadas" },
+                { "name": "Proyectos de Innovación Tecnológica" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Ciencias Geológicas",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción a la Geología" },
+                { "name": "Matemática I" },
+                { "name": "Química I" },
+                { "name": "Matemática II" },
+                { "name": "Química II" },
+                { "name": "Física I" },
+                { "name": "Introducción a la Cartografía" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Paleontología" },
+                { "name": "Mineralogía I" },
+                { "name": "Fotointerpretación y Sensores Remotos" },
+                { "name": "Física II" },
+                { "name": "Mineralogía II" },
+                { "name": "Análisis Estadístico" },
+                { "name": "Edafología" },
+                { "name": "Geología Estructural" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Sedimentología" },
+                { "name": "Petrología Ígnea" },
+                { "name": "Carteo Geológico" },
+                { "name": "Geología Histórica" },
+                { "name": "Geofísica Aplicada" },
+                { "name": "Petrología Metamórfica" },
+                { "name": "Geomorfología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Geología Regional Argentina" },
+                { "name": "Yacimientos Minerales" },
+                { "name": "Elementos de Perforaciones" },
+                { "name": "Hidrogeología" },
+                { "name": "Economía de Recursos Minerales" },
+                { "name": "Geología de Combustibles" },
+                { "name": "Geotecnia" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Geología Ambiental" },
+                { "name": "Prospección Geoquímica" },
+                { "name": "Geología Legal" },
+                { "name": "Trabajo Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Física",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Análisis Matemático I" },
+                { "name": "Geometría Analítica" },
+                { "name": "Álgebra" },
+                { "name": "Química" },
+                { "name": "Física I" },
+                { "name": "Análisis Matemático II" },
+                { "name": "Métodos Computacionales" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Análisis Matemático III" },
+                { "name": "Física II" },
+                { "name": "Termodinámica" },
+                { "name": "Física Experimental I" },
+                { "name": "Física III" },
+                { "name": "Probabilidad y Estadística" },
+                { "name": "Análisis Numérico" },
+                { "name": "Física Experimental II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Física IV" },
+                { "name": "Ondas" },
+                { "name": "Físico Matemática I" },
+                { "name": "Mecánica Analítica" },
+                { "name": "Electromagnetismo" },
+                { "name": "Físico Matemática II" },
+                { "name": "Física Experimental III" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Mecánica Cuántica" },
+                { "name": "Mecánica del Continuo" },
+                { "name": "Física del Estado Sólido" },
+                { "name": "Mecánica Estadística" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [{ "name": "Trabajo Final" }, { "name": "Otras" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Facultad de Filosofía, Humanidades y Artes",
+      "degrees": [
+        {
+          "name": "Licenciatura en Matemática",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Geometría Analítica" },
+                { "name": "Lógica y Teoría de Conjuntos" },
+                { "name": "Análisis Matemático I" },
+                { "name": "Elementos de Álgebra" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Álgebra Lineal" },
+                { "name": "Análisis Matemático II" },
+                { "name": "Estructuras Algebraicas" },
+                { "name": "Funciones Reales I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Análisis Matemático III" },
+                { "name": "Fundamentos de la Matemática" },
+                { "name": "Funciones Reales II" },
+                { "name": "Topología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Análisis Matemático IV" },
+                { "name": "Probabilidades y Estadística" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Análisis Matemático V" },
+                { "name": "Seminario I" },
+                { "name": "Seminario II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Letras",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Teoría Literaria" },
+                { "name": "Morfología y Sintaxis del Español" },
+                { "name": "Comprensión y Producción I" },
+                { "name": "Literatura Española I" },
+                { "name": "Lengua y Cultura Latina I" },
+                { "name": "Idioma Extranjero (Francés)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Lengua y Literatura Latina II" },
+                { "name": "Literatura Hispanoamericana I" },
+                { "name": "Filosofía y Conocimiento" },
+                { "name": "Sintaxis y Semántica del Español" },
+                { "name": "Comprensión y Producción II" },
+                { "name": "Literatura Argentina I" },
+                { "name": "Idioma Extranjero (Inglés)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Fonología del Español" },
+                { "name": "Literatura Española II" },
+                { "name": "Producción Literaria" },
+                { "name": "Historia del Arte" },
+                { "name": "Pragmática y Análisis del Discurso" },
+                { "name": "Literatura Hispanoamericana II" },
+                { "name": "Literatura Grecolatina" },
+                { "name": "Seminario I (Lingüística)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Lingüística General" },
+                { "name": "Literatura Argentina II" },
+                { "name": "Antropología" },
+                { "name": "Psicolingüística" },
+                { "name": "Historia de la Lengua Española" },
+                { "name": "Lengua y Cultura Griega II" },
+                { "name": "Métodos de Investigación y Crítica Literaria" },
+                { "name": "Semiótica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Métodos de Investigación Lingüística" },
+                { "name": "Literatura Románica" },
+                { "name": "Seminario II (Literatura)" },
+                { "name": "Lengua y Literatura Griega II" },
+                { "name": "Literatura Anglosajona" },
+                { "name": "Tesis de Licenciatura" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Inglés",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Gramática Inglesa I" },
+                { "name": "Lengua Inglesa I" },
+                { "name": "Introducción a la Pronunciación" },
+                { "name": "Lengua Inglesa II" },
+                { "name": "Fonética y Fonología Inglesa I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Lengua Inglesa III" },
+                { "name": "Gramática Inglesa II" },
+                { "name": "Fonética y Fonología Inglesa II" },
+                { "name": "Segunda Lengua-Cultura Extranjera" },
+                { "name": "Gramática del Español" },
+                { "name": "Filosofía Crítica" },
+                { "name": "Estudios Culturales I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Lengua Inglesa IV" },
+                { "name": "Fonética y Fonología Inglesa III" },
+                { "name": "Teorías Lingüísticas I" },
+                { "name": "Estudios Culturales II" },
+                { "name": "Adquisición de Lenguas" },
+                { "name": "Gramática Española y Discurso" },
+                { "name": "Teoría y Crítica Literaria" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Lengua Inglesa V" },
+                { "name": "Lingüística Aplicada a la Enseñanza de Lenguas" },
+                { "name": "Literatura Anglófona I" },
+                { "name": "Sociolingüística" },
+                { "name": "Literatura Anglófona II" },
+                { "name": "Pragmática y Discurso" },
+                { "name": "Historia de la Lengua Inglesa" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Literatura Anglófona III" },
+                { "name": "Tesis" },
+                { "name": "Investigación Disciplinar I" },
+                { "name": "Prácticas Discursivas" },
+                { "name": "Estudios Contrastivos del Inglés y el Español" },
+                { "name": "Teorías Lingüísticas II" },
+                { "name": "Investigación Disciplinar II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Historia",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Arqueología General" },
+                { "name": "Historia Antigua I" },
+                { "name": "Historia de España" },
+                { "name": "Introducción a la Investigación Histórica" },
+                { "name": "Filosofía" },
+                { "name": "Historia Americana I" },
+                { "name": "Historia Antigua II" },
+                { "name": "Introducción a la Historia" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Historia Argentina I" },
+                { "name": "Historia Medieval" },
+                { "name": "Política en el Área de Investigación" },
+                { "name": "Antropología Cultural" },
+                { "name": "Historia Americana II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Epistemología de la Historia" },
+                { "name": "Historia Argentina II" },
+                { "name": "Historia Moderna" },
+                { "name": "Historia Americana III" },
+                { "name": "Historia Argentina III" },
+                { "name": "Metodología de la Investigación Histórica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Explicación y Narración en la Historia" },
+                { "name": "Historia Contemporánea" },
+                { "name": "Historia de la Historiografía" },
+                { "name": "Historia Económica" },
+                { "name": "Investigación: Conocimiento y Cambios en el Mundo Contemporáneo" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Práctica Profesional" },
+                { "name": "Historia Regional" },
+                { "name": "Investigación Cualitativa" },
+                { "name": "Mundo Actual" },
+                { "name": "Taller de Producción Textual" },
+                { "name": "Tesis" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Ciencias de la Educación",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Antropología Cultural" },
+                { "name": "Introducción a la Problemática Educativa" },
+                { "name": "Problemática Filosófica" },
+                { "name": "Psicología General" },
+                { "name": "Sociología General" },
+                { "name": "Teoría de la Educación I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Psicología Evolutiva I" },
+                { "name": "Sociología de la Educación" },
+                { "name": "Historia de la Educación I" },
+                { "name": "Neuropsicología" },
+                { "name": "Psicología Evolutiva II" },
+                { "name": "Teoría de la Educación II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Prueba de Suficiencia en Idioma Moderno" },
+                { "name": "Estado, Economía y Educación" },
+                { "name": "Psicología de la Educación" },
+                { "name": "Historia de la Educación II" },
+                { "name": "Didáctica y Currículum" },
+                { "name": "Educación Especial" },
+                { "name": "Metodología de la Investigación I" },
+                { "name": "Prueba de Suficiencia en Computación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Didáctica de Niveles I" },
+                { "name": "Epistemología de las Ciencias de la Educación" },
+                { "name": "Política y Legislación Educacional" },
+                { "name": "Administración de la Educación" },
+                { "name": "Didáctica de Niveles II" },
+                { "name": "Metodología de la Investigación II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Práctica Profesional Orientada (Investigación/Docencia)" },
+                { "name": "Informática Educativa" },
+                { "name": "Tesis" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Filosofía",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Filosofía Antigua" },
+                { "name": "Historia Social" },
+                { "name": "Lengua y Cultura Griega I" },
+                { "name": "Problemática Filosófica" },
+                { "name": "Lógica I" },
+                { "name": "Psicología General" },
+                { "name": "Sociología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Antropología Cultural" },
+                { "name": "Antropología Filosófica" },
+                { "name": "Filosofía Medieval" },
+                { "name": "Lengua y Cultura Griega II" },
+                { "name": "Lengua y Cultura Latina I" },
+                { "name": "Lógica II" },
+                { "name": "Metafísica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Filosofía Moderna" },
+                { "name": "Gnoseología" },
+                { "name": "Problemática Científica" },
+                { "name": "Epistemología" },
+                { "name": "Ética" },
+                { "name": "Lengua y Cultura Latina II" },
+                { "name": "Lingüística y Semiótica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Filosofía Contemporánea" },
+                { "name": "Filosofía de la Historia" },
+                { "name": "Filosofía del Lenguaje" },
+                { "name": "Estética" },
+                { "name": "Filosofía Política" },
+                { "name": "Metodología de la Investigación Filosófica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Filosofía de la Religión" },
+                { "name": "Historia de las Ideas Latinoamericanas" },
+                { "name": "Prueba de Suficiencia en Idioma Moderno" },
+                { "name": "Tesis de Licenciatura" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Geografía",
+          "academicYears": []
+        },
+        {
+          "name": "Licenciatura en Turismo",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción al Turismo" },
+                { "name": "Geografía Turística I" },
+                { "name": "Historia I" },
+                { "name": "Antropología" },
+                { "name": "Práctica Turística I" },
+                { "name": "Idioma I (Inglés)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Geografía Turística II" },
+                { "name": "Historia II" },
+                { "name": "Estadística" },
+                { "name": "Práctica Turística II" },
+                { "name": "Promoción y Publicidad" },
+                { "name": "Relaciones Públicas y Humanas" },
+                { "name": "Idioma II (Inglés)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Legislación Turística" },
+                { "name": "Organización y Administración de Empresas Turísticas" },
+                { "name": "Práctica Turística III" },
+                { "name": "Economía del Turismo" },
+                { "name": "Planificación y Relevamiento Turístico" },
+                { "name": "Psicosociología Aplicada al Turismo" },
+                { "name": "Idioma III (Inglés)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Idioma IV (Inglés)" },
+                { "name": "Práctica Turística IV" },
+                { "name": "Servicios Turísticos I" },
+                { "name": "Contabilidad de Empresas Turísticas" },
+                { "name": "Metodología de la Investigación Turística" },
+                { "name": "Portugués I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Idioma V (Inglés)" },
+                { "name": "Práctica Turística V" },
+                { "name": "Servicios Turísticos II" },
+                { "name": "Planificación y Evaluación de Proyectos Turísticos" },
+                { "name": "Portugués II" },
+                { "name": "Tesis o Trabajo Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Artes Visuales",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Dibujo I" },
+                { "name": "Pintura" },
+                { "name": "Problemática del Arte Contemporáneo" },
+                { "name": "Lenguajes Artísticos I" },
+                { "name": "Semiología y Retórica Visual" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Dibujo II" },
+                { "name": "Grabado e Impresión" },
+                { "name": "Diseño Gráfico I" },
+                { "name": "Historia del Arte I" },
+                { "name": "Lenguajes Artísticos II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Escultura" },
+                { "name": "Historia del Arte II" },
+                { "name": "Diseño Gráfico II" },
+                { "name": "Fotografía" },
+                { "name": "Textilería" },
+                { "name": "Antropología Cultural" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Taller de Proyectos I" },
+                { "name": "Historia del Arte III" },
+                { "name": "Investigación en Artes Visuales I" },
+                { "name": "Seminario de Análisis Visual I" },
+                { "name": "Antecedentes Filosóficos Contemporáneos" },
+                { "name": "Teoría de la Comunicación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Taller de Proyectos II" },
+                { "name": "Laboratorio de Experiencias Intermedias" },
+                { "name": "Investigación en Artes Visuales II" },
+                { "name": "Tesina" },
+                { "name": "Seminario de Análisis Visual II" },
+                { "name": "Hermenéutica" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Educación Musical",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Análisis y Composición I" },
+                { "name": "Canto I" },
+                { "name": "Foniatría" },
+                { "name": "Fundamentos Psicopedagógicos de la Educación Musical" },
+                { "name": "Historia de la Música I" },
+                { "name": "Optativa I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Análisis y Composición II" },
+                { "name": "Canto II" },
+                { "name": "Conjunto Vocal I" },
+                { "name": "Folklore Musical Argentino I" },
+                { "name": "Historia de la Música II" },
+                { "name": "Optativa II" },
+                { "name": "Producción de Recursos Didácticos en Educación Musical" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Análisis y Composición III" },
+                { "name": "Conjunto Vocal II" },
+                { "name": "Dirección Coral I" },
+                { "name": "Educación Musical I" },
+                { "name": "Folklore Musical Argentino II" },
+                { "name": "Historia de la Música III" },
+                { "name": "Optativa III" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Conjunto Vocal III" },
+                { "name": "Dirección Coral II" },
+                { "name": "Educación Musical II" },
+                { "name": "Introducción a la Metodología de la Investigación" },
+                { "name": "Introducción a las Artes Contemporáneas" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Estética" },
+                { "name": "Inglés: Lectura Comprensiva" },
+                { "name": "Semiótica" },
+                { "name": "Tesis: Desarrollo de Proyectos en Educación Musical" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado en Artes Visuales",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Dibujo I" },
+                { "name": "Pintura" },
+                { "name": "Problemática del Arte Contemporáneo" },
+                { "name": "Problemáticas de la Relación Arte-Enseñanza" },
+                { "name": "Lenguajes Artísticos I" },
+                { "name": "Semiología y Retórica Visual" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Dibujo II" },
+                { "name": "Grabado e Impresión" },
+                { "name": "Diseño Gráfico I" },
+                { "name": "Historia del Arte I" },
+                { "name": "Lenguajes Artísticos II" },
+                { "name": "Sujeto del Aprendizaje" },
+                { "name": "Institución Escolar y Sistema Educativo" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Escultura" },
+                { "name": "Historia del Arte II" },
+                { "name": "Diseño Gráfico II" },
+                { "name": "Currículum y Didáctica" },
+                { "name": "Fotografía" },
+                { "name": "Textilería" },
+                { "name": "Antropología Cultural" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Taller de Proyectos" },
+                { "name": "Práctica Docente" },
+                { "name": "Historia del Arte III" },
+                { "name": "Antecedentes Filosóficos Contemporáneos" },
+                { "name": "Teoría de la Comunicación" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Física",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Análisis Matemático I" },
+                { "name": "Química General" },
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Física Introductoria" },
+                { "name": "Psicología del Sujeto" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Introducción a la Biología" },
+                { "name": "Análisis Matemático II" },
+                { "name": "Mecánica de la Partícula y del Sistema de Partículas" },
+                { "name": "Psicología del Aprendizaje" },
+                { "name": "Electricidad y Magnetismo" },
+                { "name": "Mecánica de Medios Continuos" },
+                { "name": "Sistema Educativo e Institución Escolar" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Análisis Estadístico" },
+                { "name": "Ciencias de la Tierra" },
+                { "name": "Didáctica y Currículum" },
+                { "name": "Matemática Avanzada" },
+                { "name": "Didáctica de la Física" },
+                { "name": "Electrónica" },
+                { "name": "Investigación Educativa" },
+                { "name": "Ondas" },
+                { "name": "Prueba de Suficiencia en Computación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Estructura de la Materia" },
+                { "name": "Práctica Docente" },
+                { "name": "Biología Humana y Salud" },
+                { "name": "Epistemología" },
+                { "name": "Termodinámica" },
+                { "name": "Astronomía General" },
+                { "name": "Ecología" },
+                { "name": "Prueba de Suficiencia de Inglés" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Química",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Análisis Matemático" },
+                { "name": "Química General" },
+                { "name": "Álgebra y Geometría Analítica" },
+                { "name": "Psicología del Sujeto" },
+                { "name": "Química Orgánica Alifática" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Introducción a la Biología" },
+                { "name": "Análisis Estadístico" },
+                { "name": "Mecánica de la Partícula y del Sistema de Partículas" },
+                { "name": "Psicología del Aprendizaje" },
+                { "name": "Electricidad y Magnetismo" },
+                { "name": "Química Inorgánica" },
+                { "name": "Sistema Educativo e Institución Escolar" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Ciencias de la Tierra" },
+                { "name": "Cinética y Termodinámica Química" },
+                { "name": "Didáctica y Currículum" },
+                { "name": "Química Orgánica Aromática" },
+                { "name": "Biomoléculas y Rutas Metabólicas" },
+                { "name": "Didáctica de la Química" },
+                { "name": "Investigación Educativa" },
+                { "name": "Métodos Espectroscópicos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Práctica y Residencia Docente" },
+                { "name": "Prueba de Suficiencia de Inglés" },
+                { "name": "Biología Humana y Salud" },
+                { "name": "Epistemología" },
+                { "name": "Química Analítica General" },
+                { "name": "Ecología" },
+                { "name": "Microbiología General" },
+                { "name": "Prueba de Suficiencia en Computación" },
+                { "name": "Química de los Alimentos" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Tecnología",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Matemática I" },
+                { "name": "Química General" },
+                { "name": "Sistema Educativo" },
+                { "name": "El Sujeto Psíquico y su Constitución" },
+                { "name": "Física I" },
+                { "name": "Informática" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Matemática II" },
+                { "name": "Psicología del Aprendizaje" },
+                { "name": "Química Tecnológica" },
+                { "name": "Física II" },
+                { "name": "Historia de la Tecnología" },
+                { "name": "Mediación Pedagógica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Análisis de Sistemas" },
+                { "name": "Currículum" },
+                { "name": "Tecnología y Producción I" },
+                { "name": "Administración y Gestión I" },
+                { "name": "Electrónica General y Aplicada" },
+                { "name": "Enseñanza de la Tecnología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Institución Escolar" },
+                { "name": "Sistemas de Comunicación y Multimedia" },
+                { "name": "Tecnología y Producción II" },
+                { "name": "Administración y Gestión II" },
+                { "name": "Práctica de la Enseñanza" },
+                { "name": "Proyecto Áulico Tecnológico" },
+                { "name": "Prueba de Suficiencia de Inglés" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Matemática",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Geometría Analítica" },
+                { "name": "Introducción a la Matemática" },
+                { "name": "Política y Administración de la Educación I" },
+                { "name": "Cálculo Diferencial e Integral I" },
+                { "name": "Elementos de Álgebra" },
+                { "name": "Política y Administración de la Educación II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Cálculo Diferencial e Integral II" },
+                { "name": "Estructuras de Programación" },
+                { "name": "Psicología del Aprendizaje" },
+                { "name": "Didáctica" },
+                { "name": "Física" },
+                { "name": "Probabilidades y Estadística" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Álgebra Lineal" },
+                { "name": "Currículum" },
+                { "name": "Geometría" },
+                { "name": "Didáctica de la Matemática" },
+                { "name": "Estructuras Algebraicas" },
+                { "name": "Seminario de Enseñanza I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Cálculo Numérico" },
+                { "name": "Residencia o Pasantía Docente" },
+                { "name": "Seminario de Enseñanza II" },
+                { "name": "Funciones Reales" },
+                { "name": "Práctica Docente en el Nivel Superior" },
+                { "name": "Tópicos de Fundamentos de la Matemática" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Letras",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Teoría Literaria" },
+                { "name": "Morfología y Sintaxis del Español" },
+                { "name": "Comprensión y Producción I" },
+                { "name": "Literatura Española I" },
+                { "name": "Lengua y Literatura Latina I" },
+                { "name": "Institución Escolar y Sistema Educativo" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Lengua y Literatura Latina II" },
+                { "name": "Literatura Hispanoamericana I" },
+                { "name": "Filosofía y Conocimiento" },
+                { "name": "Sintaxis y Semántica del Español" },
+                { "name": "Comprensión y Producción II" },
+                { "name": "Literatura Argentina I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Fonología del Español" },
+                { "name": "Literatura Española II" },
+                { "name": "Psicología Evolutiva y del Aprendizaje" },
+                { "name": "Optativa (Producción Literaria o Historia del Arte)" },
+                { "name": "Pragmática y Análisis del Discurso" },
+                { "name": "Literatura Hispanoamericana II" },
+                { "name": "Didáctica y Curriculum" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Literatura Argentina II" },
+                { "name": "Antropología" },
+                { "name": "Psicolingüística" },
+                { "name": "Didáctica e Investigación Educativa en Lengua y Literatura I" },
+                { "name": "Historia de la Lengua Española" },
+                { "name": "Lengua y Literatura Griega I" },
+                { "name": "Práctica Docente I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Lingüística General" },
+                { "name": "Literatura Románica" },
+                { "name": "Didáctica e Investigación Educativa en Lengua y Literatura II" },
+                { "name": "Lengua y Literatura Griega II" },
+                { "name": "Literatura Anglosajona" },
+                { "name": "Práctica Docente II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Teatro",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Actuación I" },
+                { "name": "Educación de la Voz I" },
+                { "name": "Cuerpo y Movimiento I" },
+                { "name": "Dramaturgia" },
+                { "name": "Filosofía" },
+                { "name": "Historia del Teatro Argentino" },
+                { "name": "Sistema Educativo" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Actuación II" },
+                { "name": "Historia del Teatro Occidental" },
+                { "name": "Psicología Evolutiva y del Aprendizaje" },
+                { "name": "Educación de la Voz II" },
+                { "name": "Cuerpo y Movimiento II" },
+                { "name": "Teatro Latinoamericano Siglos XX y XXI" },
+                { "name": "Análisis de la Dramaturgia Escénica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Actuación III" },
+                { "name": "Educación de la Voz III" },
+                { "name": "Cuerpo y Movimiento III" },
+                { "name": "Práctica Profesional en Contextos Sociocomunitarios" },
+                { "name": "Escenografía, Iluminación y Vestuario" },
+                { "name": "Práctica Teatral" },
+                { "name": "Mundo Contemporáneo" },
+                { "name": "Didáctica y Curriculum" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Dirección y Puesta en Escena" },
+                { "name": "Poéticas y Estéticas Teatrales" },
+                { "name": "Maquillaje y Caracterización" },
+                { "name": "Práctica Profesional Docente I" },
+                { "name": "Investigación Educativa" },
+                { "name": "Actuación IV" },
+                { "name": "Semiótica del Espectáculo" },
+                { "name": "Práctica Profesional Docente II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado Universitario en Inglés",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Gramática Inglesa I" },
+                { "name": "Lengua Inglesa I" },
+                { "name": "Introducción a la Pronunciación" },
+                { "name": "Lengua Inglesa II" },
+                { "name": "Fonética y Fonología Inglesa I" },
+                { "name": "Pedagogía" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Lengua Inglesa III" },
+                { "name": "Gramática Inglesa II" },
+                { "name": "Fonética y Fonología Inglesa II" },
+                { "name": "Psicología Evolutiva" },
+                { "name": "Lengua de Señas Argentino" },
+                { "name": "Gramática del Español" },
+                { "name": "Filosofía Crítica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Lengua Inglesa IV" },
+                { "name": "Lingüística Aplicada a la Enseñanza de Lenguas" },
+                { "name": "Fonética y Fonología Inglesa III" },
+                { "name": "Teorías Lingüísticas I" },
+                { "name": "Adquisición de Lenguas" },
+                { "name": "Estudios Culturales I" },
+                { "name": "Didáctica y Curriculum" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Lengua Inglesa V" },
+                { "name": "Literatura Anglófona I" },
+                { "name": "Estudios Culturales II" },
+                { "name": "Sociolingüística" },
+                { "name": "Voz Estética y Profesional" },
+                { "name": "Investigación Educativa" },
+                { "name": "Literatura Anglófona II" },
+                { "name": "Pragmática y Discurso" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Práctica Profesional" },
+                { "name": "Literatura Anglófona III" },
+                { "name": "Prácticas Discursivas" },
+                { "name": "Investigación Disciplinar I" },
+                { "name": "Teorías Lingüísticas II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Inglés",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Gramática Inglesa I" },
+                { "name": "Lengua Inglesa I" },
+                { "name": "Introducción a la Pronunciación" },
+                { "name": "Lengua Inglesa II" },
+                { "name": "Fonética y Fonología Inglesa I" },
+                { "name": "Pedagogía" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Lengua Inglesa III" },
+                { "name": "Gramática Inglesa II" },
+                { "name": "Fonética y Fonología Inglesa II" },
+                { "name": "Psicología Evolutiva" },
+                { "name": "Lengua de Señas Argentina" },
+                { "name": "Gramática del Español" },
+                { "name": "Filosofía Crítica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Lengua Inglesa IV" },
+                { "name": "Lingüística Aplicada a la Enseñanza de Lenguas" },
+                { "name": "Fonética y Fonología Inglesa III" },
+                { "name": "Teorías Lingüísticas I" },
+                { "name": "Voz Estética y Profesional" },
+                { "name": "Adquisición de Lenguas" },
+                { "name": "Estudios Culturales I" },
+                { "name": "Didáctica y Curriculum" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Lengua Inglesa V" },
+                { "name": "Práctica de la Enseñanza" },
+                { "name": "Literatura Anglófona I" },
+                { "name": "Estudios Culturales II" },
+                { "name": "Investigación Educativa" },
+                { "name": "Literatura Anglófona II" },
+                { "name": "Pragmática y Discurso" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado de Historia",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Historia Antigua I" },
+                { "name": "Introducción a la Investigación Histórica" },
+                { "name": "Política y Legislación Escolar" },
+                { "name": "Prehistoria y Etnohistoria General" },
+                { "name": "Filosofía" },
+                { "name": "Historia Americana I" },
+                { "name": "Historia Antigua II" },
+                { "name": "Introducción a la Historia" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Historia Argentina I" },
+                { "name": "Historia Medieval" },
+                { "name": "Psicología del Sujeto" },
+                { "name": "Antropología" },
+                { "name": "Historia Americana II" },
+                { "name": "Psicología del Aprendizaje" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Historia Argentina II" },
+                { "name": "Historia Moderna" },
+                { "name": "Problemática de la Institución Escolar" },
+                { "name": "Geografía" },
+                { "name": "Historia Americana III" },
+                { "name": "Historia Argentina III" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Didáctica y Currículum" },
+                { "name": "Historia Contemporánea" },
+                { "name": "Historia de la Historiografía" },
+                { "name": "Didáctica de la Historia" },
+                { "name": "Formación Cívica y Constitucional" },
+                { "name": "Metodología de Investigación en Historia y Cs. Sociales" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Práctica de la Enseñanza de la Historia" },
+                { "name": "Investigación Educativa" },
+                { "name": "Historia de San Juan" },
+                { "name": "Idioma Moderno" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado en Ciencias de la Educación",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Antropología Cultural" },
+                { "name": "Introducción a la Problemática Educativa" },
+                { "name": "Problemática Filosófica" },
+                { "name": "Psicología General" },
+                { "name": "Sociología General" },
+                { "name": "Teoría de la Educación I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Historia de la Educación I" },
+                { "name": "Psicología Evolutiva I" },
+                { "name": "Sociología de la Educación" },
+                { "name": "Neuropsicología" },
+                { "name": "Psicología Evolutiva II" },
+                { "name": "Teoría de la Educación II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Prueba de Suficiencia en Idioma Moderno" },
+                { "name": "Estado, Economía y Educación" },
+                { "name": "Historia de la Educación II" },
+                { "name": "Psicología de la Educación" },
+                { "name": "Didáctica y Currículum" },
+                { "name": "Educación Especial" },
+                { "name": "Metodología de la Investigación I" },
+                { "name": "Prueba de Suficiencia en Computación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Didáctica de Niveles I" },
+                { "name": "Epistemología de las Ciencias de la Educación" },
+                { "name": "Política y Legislación Educacional" },
+                { "name": "Administración de la Educación" },
+                { "name": "Didáctica de Niveles II" },
+                { "name": "Metodología de la Investigación II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Práctica Profesional Orientada (Docencia)" },
+                { "name": "Informática Educativa" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado en Filosofía",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Filosofía Antigua" },
+                { "name": "Historia Social" },
+                { "name": "Lengua y Cultura Griega I" },
+                { "name": "Problemática Filosófica" },
+                { "name": "Lógica I" },
+                { "name": "Psicología General" },
+                { "name": "Sociología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Antropología Cultural" },
+                { "name": "Antropología Filosófica" },
+                { "name": "Filosofía Medieval" },
+                { "name": "Lengua y Cultura Griega II" },
+                { "name": "Lengua y Cultura Latina I" },
+                { "name": "Lógica II" },
+                { "name": "Metafísica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Filosofía Moderna" },
+                { "name": "Gnoseología" },
+                { "name": "Problemática Científica" },
+                { "name": "Epistemología" },
+                { "name": "Ética" },
+                { "name": "Lengua y Cultura Latina II" },
+                { "name": "Lingüística y Semiótica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Filosofía Contemporánea" },
+                { "name": "Filosofía de la Historia" },
+                { "name": "Filosofía del Lenguaje" },
+                { "name": "Estética" },
+                { "name": "Filosofía Política" },
+                { "name": "Metodología de la Investigación Filosófica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Filosofía de la Religión" },
+                { "name": "Historia de las Ideas Latinoamericanas" },
+                { "name": "Prueba de Suficiencia en Idioma Moderno" },
+                { "name": "Tesis de Licenciatura" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado en Geografía",
+          "academicYears": []
+        },
+        {
+          "name": "Profesorado Universitario de Educación Musical",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Historia de la Música I" },
+                { "name": "Análisis y Composición I" },
+                { "name": "Fundamentos Psicopedagógicos de la Educación Musical" },
+                { "name": "Piano I" },
+                { "name": "Canto I" },
+                { "name": "Foniatría" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Análisis y Composición II" },
+                { "name": "Folklore Musical Argentino I" },
+                { "name": "Producción de Recursos Didácticos en Educación Musical" },
+                { "name": "Coro Conjunto Vocal I" },
+                { "name": "Historia de la Música II" },
+                { "name": "Piano II" },
+                { "name": "Canto II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Análisis y Composición III" },
+                { "name": "Educación Musical I" },
+                { "name": "Historia de la Música III" },
+                { "name": "Folklore Musical Argentino II" },
+                { "name": "Coro Conjunto Vocal II" },
+                { "name": "Dirección Coral I" },
+                { "name": "Piano III" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Educación Musical II" },
+                { "name": "Introducción a las Artes Contemporáneas" },
+                { "name": "Introducción a la Metodología de la Investigación" },
+                { "name": "Coro Conjunto Vocal III" },
+                { "name": "Dirección Coral II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado Universitario de Música",
+          "academicYears": []
+        },
+        {
+          "name": "Tecnicatura Universitaria en Turismo",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción al Turismo" },
+                { "name": "Geografía Turística I" },
+                { "name": "Historia I" },
+                { "name": "Antropología" },
+                { "name": "Práctica Turística I" },
+                { "name": "Idioma I (Inglés)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Geografía Turística II" },
+                { "name": "Historia II" },
+                { "name": "Estadística" },
+                { "name": "Práctica Turística II" },
+                { "name": "Promoción y Publicidad" },
+                { "name": "Relaciones Públicas y Humanas" },
+                { "name": "Idioma II (Inglés)" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Legislación Turística" },
+                { "name": "Organización y Administración de Empresas Turísticas" },
+                { "name": "Práctica Turística III" },
+                { "name": "Economía del Turismo" },
+                { "name": "Planificación y Relevamiento Turístico" },
+                { "name": "Psicosociología Aplicada al Turismo" },
+                { "name": "Idioma III (Inglés)" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tecnicatura Universitaria en Sistemas de Información Geográfica",
+          "academicYears": []
+        }
+      ]
+    },
+    {
+      "name": "Facultad de Ciencias Sociales",
+      "degrees": [
+        {
+          "name": "Licenciatura en Comunicación Social",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Procesos Sociales y Políticos Contemporáneos" },
+                { "name": "Comunicación, Medios y Plataformas" },
+                { "name": "Prácticas y Lenguajes en Comunicación" },
+                { "name": "Lectura y Escritura" },
+                { "name": "Teoría Social" },
+                { "name": "Imagen, Medios y Cultura Digital" },
+                { "name": "Políticas Públicas en Comunicación" },
+                { "name": "Redacción Periodística" },
+                { "name": "Diseño en Comunicación Visual" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Teorías de la Comunicación" },
+                { "name": "Producción Gráfica Periodística I" },
+                { "name": "Producción de Contenidos Sonoros y Radiales I" },
+                { "name": "Convergencia y Paradigmas Tecnológicos" },
+                { "name": "Comunicación, DDHH y Perspectiva de Géneros" },
+                { "name": "Teorías del Periodismo" },
+                { "name": "Producción Gráfica Periodística II" },
+                { "name": "Producción de Contenidos Sonoros y Radiales II" },
+                { "name": "Comunicación Institucional" },
+                { "name": "Lingüística y Comunicación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Producción Audiovisual" },
+                { "name": "Comunicación Comunitaria" },
+                { "name": "Comunicación y Cultura" },
+                { "name": "Inglés" },
+                { "name": "Producción Multimedial" },
+                { "name": "Semiótica de los Medios" },
+                { "name": "Estudios en Comunicación Digital" },
+                { "name": "Epistemología de las Cs. Sociales y la Comunicación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Investigación en Comunicación I" },
+                { "name": "Comunicación y Educación" },
+                { "name": "Comunicación Pública de la Ciencia y la Tecnología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Investigación en Comunicación II" },
+                { "name": "Extensión y Comunicación" },
+                { "name": "Planificación y Gestión de los Procesos Comunicacionales" },
+                { "name": "Análisis del Discurso" },
+                { "name": "Trabajo Integrador Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Contador Público",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Matemática" },
+                { "name": "Introducción a la Economía" },
+                { "name": "Contabilidad I" },
+                { "name": "Derecho Privado" },
+                { "name": "Administración I" },
+                { "name": "Matemática II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Derecho Privado II" },
+                { "name": "Administración II" },
+                { "name": "Cálculo Financiero" },
+                { "name": "Metodología de la Investigación" },
+                { "name": "Costos" },
+                { "name": "Derecho Privado III" },
+                { "name": "Economía I" },
+                { "name": "Inglés I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Contabilidad de Costos" },
+                { "name": "Estadística" },
+                { "name": "Derecho del Trabajo" },
+                { "name": "Sistemas de Información I" },
+                { "name": "Sistemas de Información II" },
+                { "name": "Contabilidad II" },
+                { "name": "Economía II" },
+                { "name": "Administración Financiera I" },
+                { "name": "Inglés II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Práctica Laboral" },
+                { "name": "Finanzas Públicas" },
+                { "name": "Concursos y Quiebras" },
+                { "name": "Contabilidad III" },
+                { "name": "Técnica Impositiva I" },
+                { "name": "Sistema de Información Contable" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Contabilidad Pública" },
+                { "name": "Técnica Impositiva II" },
+                { "name": "Auditoría" },
+                { "name": "Actuación Profesional del Contador" },
+                { "name": "Procedimiento Tributario" },
+                { "name": "Práctica Profesional Supervisada" },
+                { "name": "Ética y Responsabilidad Profesional" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Administración",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Matemática I" },
+                { "name": "Introducción a la Economía" },
+                { "name": "Contabilidad I" },
+                { "name": "Derecho Privado I" },
+                { "name": "Administración I" },
+                { "name": "Matemática II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Derecho Privado II" },
+                { "name": "Administración II" },
+                { "name": "Cálculo Financiero" },
+                { "name": "Metodología de la Investigación" },
+                { "name": "Costos" },
+                { "name": "Derecho Privado III" },
+                { "name": "Comportamiento Organizacional I" },
+                { "name": "Economía I" },
+                { "name": "Inglés I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Estadística" },
+                { "name": "Derecho del Trabajo y de la Seguridad Social" },
+                { "name": "Derecho Administrativo" },
+                { "name": "Sistemas de Información I" },
+                { "name": "Sistemas de Información II" },
+                { "name": "Administración de Personal I" },
+                { "name": "Administración Financiera I" },
+                { "name": "Economía II" },
+                { "name": "Inglés II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Práctica Laboral" },
+                { "name": "Finanzas Públicas" },
+                { "name": "Investigación Operativa" },
+                { "name": "Sistema de Información III" },
+                { "name": "Administración de Operaciones I" },
+                { "name": "Comercialización" },
+                { "name": "Administración Financiera II" },
+                { "name": "Régimen Tributario sobre Empresas" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Dirección General y Política de Negocios" },
+                { "name": "Investigación de Mercado" },
+                { "name": "Análisis y Evaluación de Proyectos" },
+                { "name": "Práctica Profesional Supervisada" },
+                { "name": "Ética y Responsabilidad Profesional" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Abogacía",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción al Derecho" },
+                { "name": "Introducción a la Filosofía" },
+                { "name": "Historia del Derecho" },
+                { "name": "Derecho Privado I (Parte General)" },
+                { "name": "Nociones de Ciencias Políticas" },
+                { "name": "Introducción al Estudio e Investigación Jurídica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Nociones de Ciencias Económicas" },
+                { "name": "Derecho Privado II (Derecho de las Obligaciones)" },
+                { "name": "Derecho Público Provincial y Municipal" },
+                { "name": "Derecho Privado III (Derecho Comercial)" },
+                { "name": "Derecho Constitucional" },
+                { "name": "Derecho Penal I" },
+                { "name": "Nociones de Sociología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Derecho Privado IV (Contratos)" },
+                { "name": "Teoría General del Proceso" },
+                { "name": "Derecho Penal II" },
+                { "name": "Derechos Humanos" },
+                { "name": "Derecho Privado V (Sociedades)" },
+                { "name": "Derecho del Trabajo y de la Seguridad Social" },
+                { "name": "Derecho Financiero" },
+                { "name": "Taller de Oratoria" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Derecho Privado VI (Concursos y Quiebras)" },
+                { "name": "Derecho Privado VII (Derecho de Familia)" },
+                { "name": "Derecho Procesal Penal" },
+                { "name": "Derecho Administrativo" },
+                { "name": "Derecho Procesal Civil y Comercial" },
+                { "name": "Derecho Privado VIII" },
+                { "name": "Derecho del Consumidor y el Usuario" },
+                { "name": "Taller de Resolución Alternativa de Conflictos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Práctica Profesional Civil" },
+                { "name": "Derecho Privado IX (Sucesiones)" },
+                { "name": "Derecho Privado X (Navegación y Transporte)" },
+                { "name": "Derecho Internacional Privado" },
+                { "name": "Derecho Internacional Público y Derecho de la Integración" },
+                { "name": "Derecho Penal Económico y Tributario" },
+                { "name": "Derecho de los Recursos Naturales y Medio Ambiente" },
+                { "name": "Filosofía del Derecho" },
+                { "name": "Práctica Profesional Penal" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Sociología",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Filosofía Social" },
+                { "name": "Sociología Histórica del Mundo Moderno y Contemporáneo" },
+                { "name": "Introducción al Estudio de las Organizaciones Sociales" },
+                { "name": "Introducción al Conocimiento Científico" },
+                { "name": "Teoría Sociológica I" },
+                { "name": "Taller de Enfoques Participativos" },
+                { "name": "Inglés" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Investigación Social I" },
+                { "name": "Antropología Social" },
+                { "name": "Estadística Aplicada a las Ciencias Sociales" },
+                { "name": "Teoría Sociológica II" },
+                { "name": "Sociología Histórica Argentina I" },
+                { "name": "Economía Política" },
+                { "name": "Herramientas Informáticas" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Investigación Social II" },
+                { "name": "Sociología Política" },
+                { "name": "Sociología Histórica Argentina II" },
+                { "name": "Planificación" },
+                { "name": "Teoría Sociológica III" },
+                { "name": "Sociología del Conocimiento" },
+                { "name": "Taller de Producción de Textos Científicos" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Investigación Social III" },
+                { "name": "Sociología Histórica Latinoamericana" },
+                { "name": "Teoría Sociológica IV" },
+                { "name": "Epistemología de las Ciencias Sociales" },
+                { "name": "Sociología de la Población" },
+                { "name": "Políticas Públicas" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Taller Proyecto de Investigación" },
+                { "name": "Estructura y Dinámica Social Argentina" },
+                { "name": "Seminario Electivo" },
+                { "name": "Tesis de Grado" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profesorado en Sociología",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Filosofía Social" },
+                { "name": "Sociología Histórica del Mundo Moderno y Contemporáneo" },
+                { "name": "Introducción al Estudio de las Organizaciones Sociales" },
+                { "name": "Introducción al Conocimiento Científico" },
+                { "name": "Teoría Sociológica I" },
+                { "name": "Taller de Enfoques Participativos" },
+                { "name": "Inglés" },
+                { "name": "Perspectivas Sociológicas del Sistema Educativo" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Investigación Social I" },
+                { "name": "Antropología Social" },
+                { "name": "Estadística Aplicada a las Ciencias Sociales" },
+                { "name": "Teoría Sociológica II" },
+                { "name": "Sociología Histórica Argentina I" },
+                { "name": "Economía Política" },
+                { "name": "Herramientas Informáticas" },
+                { "name": "Psicología del Desarrollo y de la Educación" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Investigación Social II" },
+                { "name": "Sociología Política" },
+                { "name": "Sociología Histórica Argentina II" },
+                { "name": "Planificación" },
+                { "name": "Teoría Sociológica III" },
+                { "name": "Sociología del Conocimiento" },
+                { "name": "Taller de Producción de Textos Científicos" },
+                { "name": "Curriculum y Didáctica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Investigación Social III" },
+                { "name": "Sociología Histórica Latinoamericana" },
+                { "name": "Teoría Sociológica IV" },
+                { "name": "Sociología de la Educación" },
+                { "name": "Epistemología de las Ciencias Sociales" },
+                { "name": "Sociología de la Población" },
+                { "name": "Políticas Públicas" },
+                { "name": "Residencia y Práctica de la Enseñanza de la Sociología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Taller Proyecto de Investigación" },
+                { "name": "Estructura y Dinámica Social Argentina" },
+                { "name": "Seminario Electivo" },
+                { "name": "Tesis de Grado" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Ciencias Políticas",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Ciencias Políticas" },
+                { "name": "Sociología" },
+                { "name": "Teoría General de la Administración" },
+                { "name": "Teoría Política I" },
+                { "name": "Psicología Política I" },
+                { "name": "Estructura y Procesos Sociopolíticos en Argentina" },
+                { "name": "Economía Política II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Teoría Política II" },
+                { "name": "Derecho Constitucional" },
+                { "name": "Estadística" },
+                { "name": "Derecho Administrativo" },
+                { "name": "Estructuras y Procesos Sociopolíticos Contemporáneos" },
+                { "name": "Sistemas Políticos Comparados" },
+                { "name": "Economía Política II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Historia de las Ideas Políticas I" },
+                { "name": "Política Internacional" },
+                { "name": "Administración Pública Municipal" },
+                { "name": "Metodología de la Investigación I" },
+                { "name": "Política Económica I" },
+                { "name": "Administración Pública Provincial" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Historia de las Ideas Políticas II" },
+                { "name": "Administración Pública Comparada" },
+                { "name": "Estructuras y Procesos Sociopolíticos en América Latina" },
+                { "name": "Metodología de la Investigación II" },
+                { "name": "Política Fiscal" },
+                { "name": "Economía Internacional e Integración Regional" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Análisis Político" },
+                { "name": "Política Económica II" },
+                { "name": "Pensamiento Político Contemporáneo" },
+                { "name": "Teoría y Técnicas de las Políticas Públicas" },
+                { "name": "Gobierno y Gestión Pública" },
+                { "name": "Taller de Investigación y Práctica en Ciencia Política" },
+                { "name": "Prueba de Suficiencia en Informática" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tecnicatura Universitaria en Administración Pública",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Ciencias Políticas" },
+                { "name": "Teoría General de la Administración" },
+                { "name": "Sociología" },
+                { "name": "Comunicación Institucional" },
+                { "name": "Economía Política" },
+                { "name": "Teoría Política" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Administración Pública I" },
+                { "name": "Política Fiscal" },
+                { "name": "Estadística" },
+                { "name": "Derecho Administrativo" },
+                { "name": "Técnicas de Gestión Administrativa" },
+                { "name": "Informática I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Contabilidad Pública" },
+                { "name": "Administración Pública II" },
+                { "name": "Metodología de la Investigación" },
+                { "name": "Relaciones Públicas" },
+                { "name": "Informática II" },
+                { "name": "Programación y Evaluación de Proyectos" },
+                { "name": "Trabajo de Integración Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Licenciatura en Trabajo Social",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Teoría de la Intervención I" },
+                { "name": "Fundamentos del Trabajo Social" },
+                { "name": "Taller I: Instrumentos metodológicos del Trabajo Social" },
+                { "name": "Filosofía Social" },
+                { "name": "Teoría Política" },
+                { "name": "Realidad Social Argentina" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Teoría de la Intervención II: Trabajo Social con Grupos" },
+                { "name": "Taller II: Práctica de Grupo" },
+                { "name": "Teoría Sociológico" },
+                { "name": "Antropología Social y Cultural" },
+                { "name": "Epistemología de las Cs. Sociales" },
+                { "name": "Estadística y Demografía" },
+                { "name": "Psicología Social" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Teoría de la Intervención III: Trabajo Social Comunitario" },
+                { "name": "Taller III: Abordaje Comunitario" },
+                { "name": "Política Social" },
+                { "name": "Planificación Social" },
+                { "name": "Investigación Social I" },
+                { "name": "Economía Política" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Teoría de la Intervención IV: Trabajo Social Familiar" },
+                { "name": "Taller IV: Abordaje Familiar" },
+                { "name": "Administración y Gestión Social" },
+                { "name": "Investigación Social II" },
+                { "name": "Psicología Evolutiva y de la Personalidad" },
+                { "name": "Inglés" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Práctica Pre Profesional Integrada" },
+                { "name": "Trabajo Final de Investigación" },
+                { "name": "Computación" },
+                { "name": "Curso Libre I" },
+                { "name": "Curso Libre II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Facultad de Arquitectura, Urbanismo y Diseño",
+      "degrees": [
+        {
+          "name": "Arquitectura y Urbanismo",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Taller de Arquitectura I" },
+                { "name": "Morfológía I" },
+                { "name": "Introducción al Pensamiento Proyectual" },
+                { "name": "Matemática" },
+                { "name": "Física Aplicada a la Arquitectura" },
+                { "name": "Dibujo Arquitectónico" },
+                { "name": "Introducción a la Tecnología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Morfológía II" },
+                { "name": "Teoría, Historia y Crítica Arquitectónica I" },
+                { "name": "Estructuras I" },
+                { "name": "Construcciones I" },
+                { "name": "Instalaciones I" },
+                { "name": "Taller de Arquitectura II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Taller de Arquitectura III" },
+                { "name": "Morfológía III" },
+                { "name": "Teoría, Historia y Crítica Arquitectónica II" },
+                { "name": "Estructuras II" },
+                { "name": "Construcciones II" },
+                { "name": "Instalaciones II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Taller de Arquitectura IV" },
+                { "name": "Teoría, Historia y Crítica Arquitectónica III" },
+                { "name": "Estructuras III" },
+                { "name": "Producción, Gestión y Ejecución de Obras" },
+                { "name": "Introducción al Urbanismo" },
+                { "name": "Programación Visual de Espacios Verdes" },
+                { "name": "Arquitectura Legal" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Taller de Arquitectura V" },
+                { "name": "Estructuras IV" },
+                { "name": "Inversión y Arquitectura" },
+                { "name": "Teoría, Historia y Crítica Arquitectónica IV" },
+                { "name": "Urbanismo I" },
+                { "name": "Tasación y Peritaje" },
+                { "name": "Seguridad Laboral e Impacto Ambiental en la Industria de la Construcción" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "6to",
+              "subjects": [
+                { "name": "Taller de Arquitectura VI" },
+                { "name": "Urbanismo II" },
+                { "name": "Prácticas Académicas de Grado" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Diseño Gráfico",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción al Proyecto de Diseño" },
+                { "name": "Morfológía General" },
+                { "name": "Matemática" },
+                { "name": "Dibujo a Mano Alzada" },
+                { "name": "Física General" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Taller Diseño Gráfico I" },
+                { "name": "Tipografía I" },
+                { "name": "Comunicación" },
+                { "name": "Teoría, Historia y Crítica del Diseño y el Arte I" },
+                { "name": "Tecnología de Gráfica Digital I" },
+                { "name": "Lenguaje Formal I" },
+                { "name": "Tecnología de los Materiales" },
+                { "name": "Dibujo del Espacio Tridimensional" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Taller Diseño Gráfico II" },
+                { "name": "Lenguaje Formal II" },
+                { "name": "Tipografía II" },
+                { "name": "Teoría, Historia y Crítica del Diseño y el Arte II" },
+                { "name": "Tecnologías de Reproducción Industrial" },
+                { "name": "Tecnología de Gráfica Digital II" },
+                { "name": "Semiótica" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Gráfica para Producto" },
+                { "name": "Estadística Aplicada al Diseño" },
+                { "name": "Taller Diseño Gráfico III" },
+                { "name": "Investigación de Mercados" },
+                { "name": "Legislación del Diseño" },
+                { "name": "Tecnología de Gráfica Digital III" },
+                { "name": "Sociología" },
+                { "name": "Metodología Aplicada al Diseño" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Gestión Empresarial y Mercadotecnia Aplicada" },
+                { "name": "Taller Diseño Gráfico IV" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Diseño Industrial",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción al Proyecto de Diseño" },
+                { "name": "Morfológía General" },
+                { "name": "Matemática" },
+                { "name": "Dibujo a Mano Alzada" },
+                { "name": "Física General" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Taller de Diseño Industrial I" },
+                { "name": "Gráfica Sistemática I" },
+                { "name": "Génesis Formal I" },
+                { "name": "Materiales y Procesos I" },
+                { "name": "Ergonomía General" },
+                { "name": "Física Aplicada" },
+                { "name": "Estadística Aplicada al Diseño" },
+                { "name": "Matemática Aplicada" },
+                { "name": "Teoría, Historia y Crítica I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Taller de Diseño Industrial II" },
+                { "name": "Gráfica Sistemática II" },
+                { "name": "Génesis Formal II" },
+                { "name": "Materiales y Procesos II" },
+                { "name": "Legislación del Diseño" },
+                { "name": "Teoría, Historia y Crítica II" },
+                { "name": "Ergonomía Aplicada" },
+                { "name": "Sociología" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Taller de Diseño Industrial III" },
+                { "name": "Gráfica Sistemática III" },
+                { "name": "Génesis Formal III" },
+                { "name": "Tecnología Aplicada" },
+                { "name": "Teoría, Historia y Crítica III" },
+                { "name": "Metodología Aplicada al Diseño" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Administración Industrial" },
+                { "name": "Gestión Empresarial y Mercadotecnia Aplicada" },
+                { "name": "Taller de Diseño Industrial IV" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Escuela Universitaria de Ciencias de la Salud",
+      "degrees": [
+        {
+          "name": "Enfermería",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Anatomofisiología" },
+                { "name": "Química Biológica" },
+                { "name": "Microbiología y Parasitología" },
+                { "name": "Fundamentos de Enfermería" },
+                { "name": "Antropología" },
+                { "name": "Enfermería Comunitaria" },
+                { "name": "Nutrición y Dietoterapia" },
+                { "name": "Informática" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Filosofía I" },
+                { "name": "Enfermería Clínica" },
+                { "name": "Farmacología" },
+                { "name": "Psicología" },
+                { "name": "Enfermería Quirúrgica" },
+                { "name": "Salud Mental" },
+                { "name": "Sociología I" },
+                { "name": "Redacción y Divulgación Científica" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Enfermería Obstétrica" },
+                { "name": "Deontología y Bioética I" },
+                { "name": "Epidemiología" },
+                { "name": "Investigación en Enfermería I" },
+                { "name": "Enfermería Pediátrica" },
+                { "name": "Gestión y Legislación en Enfermería" },
+                { "name": "Práctica Integrada I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Cuidado Intensivo Adulto" },
+                { "name": "Educación en Enfermería" },
+                { "name": "Filosofía II" },
+                { "name": "Cuidado Intensivo Pediátrico" },
+                { "name": "Sociología II" },
+                { "name": "Deontología y Bioética II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Investigación en Enfermería II" },
+                { "name": "Gestión en Enfermería" },
+                { "name": "Inglés Técnico" },
+                { "name": "Salud Colectiva" },
+                { "name": "Taller de Investigación en Enfermería" },
+                { "name": "Práctica Integrada II" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Obstetricia",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Fisiología" },
+                { "name": "Introducción a la Obstetricia" },
+                { "name": "Embriología y Genética" },
+                { "name": "Biofísica y Bioquímica" },
+                { "name": "Microbiología, Parasitología e Inmunología" },
+                { "name": "Antropología Social y Cultural" },
+                { "name": "Informática" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Obstetricia Normal" },
+                { "name": "Neonatología" },
+                { "name": "Psicología General y Patológica" },
+                { "name": "Salud Pública" },
+                { "name": "Taller: Salud Comunitaria en Obstetricia" },
+                { "name": "Farmacología" },
+                { "name": "Inglés Técnico" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Obstetricia Patológica y Quirúrgica" },
+                { "name": "Neonatología Patológica" },
+                { "name": "Psicología Evolutiva y del Embarazo" },
+                { "name": "Lactancia Materna y Puericultura" },
+                { "name": "Salud Mental" },
+                { "name": "Práctica Hospitalaria I" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Obstetricia Clínica I" },
+                { "name": "Psicoprofilaxis Obstétrica" },
+                { "name": "Salud Sexual y Reproductiva" },
+                { "name": "Administración Hospitalaria y Gestión en Salud" },
+                { "name": "Obstetricia Clínica II" },
+                { "name": "Diagnóstico Ecográfico" },
+                { "name": "Práctica Hospitalaria II" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "5to",
+              "subjects": [
+                { "name": "Metodología de la Investigación" },
+                { "name": "Taller de Trabajo Final" },
+                { "name": "Marco Legal y Ética Profesional" },
+                { "name": "Educación en Obstetricia" },
+                { "name": "Informática Aplicada a la Obstetricia" },
+                { "name": "Práctica Hospitalaria Final" },
+                { "name": "Trabajo Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Asistente Dental",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Introducción a Asistente Dental" },
+                { "name": "Anatomía de Cabeza, Cuello y Dentaria" },
+                { "name": "Histología" },
+                { "name": "Ergonomía Odontológica" },
+                { "name": "Bioseguridad y Esterilización" },
+                { "name": "Fisiología" },
+                { "name": "Instrumental y Materiales Odontológicos I" },
+                { "name": "Administración del Consultorio Odontológico" },
+                { "name": "Psicología Evolutiva" },
+                { "name": "Urgencias" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Instrumental y Materiales Odontológicos II" },
+                { "name": "Cirugía I" },
+                { "name": "Deodontología y Marco Legal" },
+                { "name": "Microbiología" },
+                { "name": "Diagnóstico por Imágenes" },
+                { "name": "Paciente con Discapacidad" },
+                { "name": "Cirugía II" },
+                { "name": "Laboratorio Dental" },
+                { "name": "Prótesis" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Taller de Primeros Auxilios" },
+                { "name": "Informática" },
+                { "name": "Práctica Integradora Final" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delegación Valles Sanjuaninos",
+      "degrees": [
+        {
+          "name": "Profesorado en Música con Orientación en Música Popular",
+          "academicYears": [
+            {
+              "name": "1ro",
+              "subjects": [
+                { "name": "Producción y Análisis Musical I: Introducción a la Música Popular" },
+                { "name": "Lenguaje Musical y Audioperceptiva I" },
+                { "name": "Instrumento I: Piano o Guitarra" },
+                { "name": "Canto I" },
+                { "name": "Percusión I" },
+                { "name": "Fundamentos Psicopedagógicos de la Educación" },
+                { "name": "Historia General de la Música" },
+                { "name": "Práctica Profesional I: Contextos Amplios" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "2do",
+              "subjects": [
+                { "name": "Producción y Análisis Musical II: Música Popular Argentina y Latinoamericana" },
+                { "name": "Lenguaje Musical y Audioperceptiva II" },
+                { "name": "Instrumento II: Piano o Guitarra" },
+                { "name": "Canto II" },
+                { "name": "Percusión II" },
+                { "name": "Didáctica y Currículum" },
+                { "name": "Historia de la Música en América y Argentina" },
+                { "name": "Psicología del Desarrollo" },
+                { "name": "Identidad, Estado y Sociedad en Latinoamérica y Argentina" },
+                { "name": "Práctica Profesional II: Institución y Contexto" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "3ro",
+              "subjects": [
+                { "name": "Producción y Análisis Musical III: Música Popular Urbana Contemporánea" },
+                { "name": "Composición I" },
+                { "name": "Instrumento III: Piano o Guitarra" },
+                { "name": "Producción de Recursos Didácticos y Compositivos" },
+                { "name": "Laboratorio de Audio" },
+                { "name": "Didáctica de la Música" },
+                { "name": "Expresión Corporal y Danzas" },
+                { "name": "Etnomusicología" },
+                { "name": "Práctica Profesional III: Aula e Institución" },
+                { "name": "Otras" }
+              ]
+            },
+            {
+              "name": "4to",
+              "subjects": [
+                { "name": "Producción y Análisis Musical IV: Música Popular Universales, Tango y Jazz" },
+                { "name": "Composición II" },
+                { "name": "Música y Medios Audiovisuales" },
+                { "name": "Estética" },
+                { "name": "Introducción a la Metodología de la Investigación" },
+                { "name": "Práctica Profesional IV: Residencia" },
+                { "name": "Otras" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tecnicatura Universitaria en Exploración Geológica",
+          "academicYears": []
+        },
+        {
+          "name": "Tecnicatura Universitaria en Operaciones de Mina",
+          "academicYears": []
+        },
+        {
+          "name": "Tecnicatura Universitaria en Procesamiento de Minerales",
+          "academicYears": []
+        },
+        {
+          "name": "Tecnicatura Universitaria en Inglés para los Servicios y la Industria",
+          "academicYears": []
+        },
+        {
+          "name": "Tecnicatura Universitaria en Higiene y Seguridad Laboral en la Industria de la Construcción",
+          "academicYears": []
+        },
+        {
+          "name": "Tecnicatura Universitaria en Diseño de Indumentaria y Textil",
+          "academicYears": []
+        }
+      ]
+    }
+  ]
+}

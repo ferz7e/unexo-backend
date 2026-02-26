@@ -1,0 +1,8 @@
+-- AlterTable
+ALTER TABLE "Ad" ALTER COLUMN "isActive" SET DEFAULT false;
+
+-- AlterTable
+ALTER TABLE "AdContract" ALTER COLUMN "startDate" DROP NOT NULL,
+ALTER COLUMN "endDate" DROP NOT NULL,
+ALTER COLUMN "status" SET DEFAULT 'pending',
+ALTER COLUMN "price" SET DEFAULT 0;

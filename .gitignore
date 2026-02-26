@@ -1,0 +1,11 @@
+# Node dependencias
+node_modules
+# Keep environment variables out of version control
+.env
+.env.production
+# Prisma
+/src/generated/prisma
+# build
+/dist
+# md
+Md

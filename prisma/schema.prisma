@@ -1,0 +1,380 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ------------------------------------------------------------------------- > Enums
+
+enum Role {
+  user
+  admin
+  founder
+}
+
+// ------------------------------------------------------------------------- > User
+
+model User {
+  id                   Int                     @id @default(autoincrement())
+  name                 String                  @db.VarChar(100)
+  email                String                  @unique @db.VarChar(255)
+  password             String                  @db.VarChar(255)
+  profilePhoto         String?                 @db.Text
+  registerDate         DateTime                @default(now()) @db.Timestamp(0)
+  resetToken           String?                 @db.VarChar(255)
+  resetTokenExpiration DateTime?
+  role                 Role                    @default(user)
+  points               Int                     @default(0)
+  isVerified           Boolean                 @default(false)
+  strikes              Int                     @default(0)
+  registerToken        String?                 @db.VarChar(255)
+  cafesitoUrl          String?                 @db.VarChar(255)
+  aliasCbu             String?                 @db.VarChar(100) 
+
+  contributions        Contribution[]
+  likesOnContributions LikeContribution[]
+  reports              Report[]
+  notifications        Notification[]
+  savedContributions   SavedContribution[]
+  downloads            DownloadContribution[]
+  logsAffected         Log[]                   @relation("LogUser")
+  logsPerformed        Log[]                   @relation("LogAdmin")
+  reportsMade          Report[]                @relation("ReportReporter")
+
+}
+
+// ------------------------------------------------------------------------- > Contribution
+
+model ContributionType {
+  id            Int            @id @default(autoincrement())
+  name          String         @unique @db.VarChar(50)
+  contributions Contribution[]
+}
+
+enum ContributionStatus {
+  active
+  suspended
+  deleted
+}
+
+model Contribution {
+  id               Int                     @id @default(autoincrement())
+  userId           Int
+  title            String                  @db.VarChar(255)
+  description      String                  @db.Text
+  url              String                  @db.VarChar(500)
+  typeId           Int
+  likesCount       Int                     @default(0)
+  facultyId        Int
+  degreeId         Int
+  yearId           Int
+  subjectId        Int
+  isActive         Boolean                 @default(true) // control USER
+  status           ContributionStatus      @default(active) // control ADMIN
+  createdAt        DateTime                @default(now()) @db.Timestamp(0)
+
+  user             User                    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  faculty          Faculty                 @relation(fields: [facultyId], references: [id], onDelete: Cascade)
+  degree           Degree                  @relation(fields: [degreeId], references: [id], onDelete: Cascade)
+  academicYear     AcademicYear            @relation(fields: [yearId], references: [id], onDelete: Cascade)
+  subject          Subject                 @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  type             ContributionType        @relation(fields: [typeId], references: [id], onDelete: Cascade)
+
+  likes            LikeContribution[]
+  reports          Report[]
+  savedByUsers     SavedContribution[]
+  downloads        DownloadContribution[]
+
+  @@index([userId])
+  @@index([facultyId])
+  @@index([degreeId])
+  @@index([yearId])
+  @@index([subjectId])
+  @@index([typeId])
+  @@index([isActive])
+  @@index([status])
+  @@index([createdAt])
+}
+
+
+// ------------------------------------------------------------------------- > DownloadContribution
+
+model DownloadContribution {
+  id              Int           @id @default(autoincrement())
+  userId          Int
+  contributionId  Int
+  downloadedAt    DateTime      @default(now()) @db.Timestamp(0)
+
+  user            User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  contribution    Contribution  @relation(fields: [contributionId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([contributionId])
+  @@index([downloadedAt])
+  @@unique([userId, contributionId])
+}
+
+// ------------------------------------------------------------------------- > SavedContribution
+
+model SavedContribution {
+  id              Int           @id @default(autoincrement())
+  userId          Int
+  contributionId  Int
+  savedAt         DateTime      @default(now()) @db.Timestamp(0)
+
+  user            User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  contribution    Contribution  @relation(fields: [contributionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, contributionId])
+  @@index([contributionId])
+  @@index([savedAt])
+}
+
+// ------------------------------------------------------------------------- > LikeContribution
+
+model LikeContribution {
+  id              Int           @id @default(autoincrement())
+  userId          Int
+  contributionId  Int
+  value           Int           @default(1)
+  addedAt         DateTime      @default(now()) @db.Timestamp(0)
+
+  user            User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  contribution    Contribution  @relation(fields: [contributionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, contributionId])
+  @@index([contributionId])
+}
+
+// ------------------------------------------------------------------------- > Report
+
+model ReportReason {
+  id      Int      @id @default(autoincrement())
+  name    String   @unique
+  reports Report[]
+}
+
+enum ReportStatus {
+  pending
+  reviewing
+  resolved
+}
+
+model Report {
+  id             Int           @id @default(autoincrement())
+  reporterId     Int
+  userId         Int
+  contributionId Int
+  reasonId       Int
+  description    String        @db.Text
+  status         ReportStatus  @default(pending)
+  createdAt      DateTime      @default(now()) @db.Timestamp(0)
+
+  reason         ReportReason  @relation(fields: [reasonId], references: [id])
+  user           User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  contribution   Contribution  @relation(fields: [contributionId], references: [id], onDelete: Cascade)
+  reporter       User          @relation("ReportReporter", fields: [reporterId], references: [id], onDelete: Cascade)
+
+
+  @@index([status])
+  @@index([contributionId])
+  @@index([createdAt])
+}
+
+// ------------------------------------------------------------------------- > BannedEmail
+
+model BannedEmail {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique @db.VarChar(255)
+  reason    String?  @db.Text
+  createdAt DateTime @default(now()) @db.Timestamp(0)
+}
+
+// ------------------------------------------------------------------------- > Log
+
+enum LogType {
+  userDeleted
+  userStrike
+  contributionDeleted
+  updateContributionStatus
+  other
+}
+
+model Log {
+  id          Int      @id @default(autoincrement())
+  type        LogType
+  description String   @db.Text
+
+  userId      Int?      // usuario afectado
+  adminId     Int?     // admin que ejecutó la acción 
+  isSystem    Boolean  @default(false)
+
+  createdAt   DateTime @default(now()) @db.Timestamp(0)
+
+  user        User?     @relation("LogUser", fields: [userId], references: [id])
+  admin       User?    @relation("LogAdmin", fields: [adminId], references: [id])
+
+  @@index([userId])
+  @@index([adminId])
+  @@index([type])
+}
+
+
+// ------------------------------------------------------------------------- > Notification
+
+model NotificationType {
+  id             Int            @id @default(autoincrement())
+  name           String         @unique
+  notifications  Notification[]
+}
+
+model Notification {
+  id                 Int              @id @default(autoincrement())
+  userId             Int
+  notificationTypeId Int       
+  message            String           @db.Text
+  isRead             Boolean          @default(false)
+  createdAt          DateTime         @default(now()) @db.Timestamp(0)
+
+  user               User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  notificationType   NotificationType @relation(fields: [notificationTypeId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([createdAt]) 
+}
+
+// ------------------------------------------------------------------------- > Ads
+
+enum AdPage {
+  register
+  login
+  landing
+  account
+  search
+  contribution
+  dashboard
+}
+
+enum AdSlot {
+  sidebar
+  banner
+}
+
+enum AdContractStatus {
+  pending
+  active
+  expired
+  canceled
+}
+
+model Ad {
+  id                  Int      @id @default(autoincrement())
+
+  page                AdPage
+  slot                AdSlot
+  order               Int      @default(0)
+
+  currentAdContractId Int? @unique
+  currentAdContract   AdContract? @relation("AdCurrentContract", fields: [currentAdContractId], references: [id])
+
+  imageDesktop        String?
+  imageMobile         String?
+  targetUrl           String?
+
+  isActive            Boolean  @default(false)
+  createdAt           DateTime @default(now())
+
+  contracts           AdContract[] @relation("AdContracts")
+
+  @@unique([page, slot, order])
+}
+
+
+model AdContract {
+  id            Int         @id @default(autoincrement())
+  adId          Int
+  advertiserId  Int
+
+  startDate     DateTime?
+  endDate       DateTime?
+  status        AdContractStatus   @default(pending)
+  price         Int        @default(0)
+  currency      String     @default("ARS")
+  clicks        Int        @default(0)
+
+  ad            Ad         @relation("AdContracts", fields: [adId], references: [id])
+  currentForAd  Ad?        @relation("AdCurrentContract")
+  advertiser    Advertiser @relation(fields: [advertiserId], references: [id])
+  createdAt     DateTime   @default(now())
+
+  @@index([adId])
+  @@index([advertiserId])
+  @@index([adId, status])
+  @@index([status, startDate, endDate])
+}
+
+model Advertiser {
+  id        Int      @id @default(autoincrement())
+  name      String   @db.VarChar(255)
+  email     String?  @db.VarChar(255)
+  phone     String?  @db.VarChar(50)
+
+  contracts AdContract[]
+
+  createdAt DateTime @default(now())
+
+  @@index([email])
+}
+
+
+// ------------------------------------------------------------------------- > Static Data
+
+model Faculty {
+  id           Int            @id @default(autoincrement())
+  name         String         @unique @db.VarChar(255)
+
+  degrees      Degree[]
+  contributions Contribution[]
+}
+
+model Degree {
+  id            Int           @id @default(autoincrement())
+  name          String        @db.VarChar(255)
+  facultyId     Int
+
+  faculty       Faculty       @relation(fields: [facultyId], references: [id], onDelete: Cascade)
+  contributions Contribution[]
+  academicYears AcademicYear[]
+
+  @@index([facultyId])
+  @@unique([name, facultyId])
+
+}
+
+model AcademicYear {
+  id           Int            @id @default(autoincrement())
+  name         String         @db.VarChar(50)
+  degreeId     Int
+
+  degree       Degree         @relation(fields: [degreeId], references: [id], onDelete: Cascade)
+  contributions Contribution[]
+  subjects     Subject[]
+
+  @@index([degreeId])
+  @@unique([name, degreeId])
+}
+
+model Subject {
+  id             Int           @id @default(autoincrement())
+  name           String        @db.VarChar(255)
+  yearId         Int
+
+  academicYear   AcademicYear  @relation(fields: [yearId], references: [id], onDelete: Cascade)
+  contributions  Contribution[]
+
+  @@index([yearId])
+  @@unique([name, yearId])
+}
